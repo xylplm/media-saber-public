@@ -1,5 +1,28 @@
 [
   {
+    "version": "DEV_202612021628",
+    "items": [
+      {
+        "commit": "8fe63f0dcae1ee47008979d875620d9edf478e53",
+        "author": "xylplm",
+        "date": "2026-12-02 14:04:38",
+        "message": "feat ✨: 任务卡支持失败云端资源快捷举报与查看资源，云端资源页支持csHashId深链"
+      },
+      {
+        "commit": "22aa107b3663c3f3ce7cdfbbc5a47aa784802d63",
+        "author": "xylplm",
+        "date": "2026-12-02 10:58:55",
+        "message": "deps 📦: 前端依赖升级至 Angular 22.3 及最新兼容版本"
+      },
+      {
+        "commit": "366cd309bd9b962fb2c990b19b5e6b18ae5293e4",
+        "author": "xylplm",
+        "date": "2026-11-24 21:03:08",
+        "message": "feat ✨: 站点表单两步验证密钥实时预览与倒计时, 配错密钥当场可见"
+      }
+    ]
+  },
+  {
     "version": "DEV_202611242319",
     "items": [
       {
@@ -107,23 +130,6 @@
         "author": "xylplm",
         "date": "2026-11-20 22:53:24",
         "message": "feat ✨: 系统备份数据库工具检测安装按钮, 未就绪结论弹窗完整展示处理指引"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611200827",
-    "items": [
-      {
-        "commit": "03ec160b01c7dd4d3eab9eb67b69faa34b3f721a",
-        "author": "xylplm",
-        "date": "2026-11-20 08:00:50",
-        "message": "feat ✨: 修为与账本页新增贡献申报入口，运维管理新增贡献申报审核页"
-      },
-      {
-        "commit": "836c21c0292385540847e85b51a6ecbc7bd30e19",
-        "author": "liurongjie",
-        "date": "2026-11-20 01:07:25",
-        "message": "feat(site-message): 点击查看消息详情自动标记已读"
       }
     ]
   }

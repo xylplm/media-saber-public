@@ -1,5 +1,52 @@
 [
   {
+    "version": "DEV_202612021628",
+    "items": [
+      {
+        "commit": "b6b74b891e53a5afa6d010201ce6c639da438a22",
+        "author": "liurongjie",
+        "date": "2026-12-02 16:02:44",
+        "message": "fix: Plex 刷新合并搜索路径与请求路径去重, 修复请求路径漏刷"
+      },
+      {
+        "commit": "6edfa95dd4cd4095691f8130d245e0fdf6b7fd78",
+        "author": "xylplm",
+        "date": "2026-12-02 14:04:13",
+        "message": "feat ✨: 云存储任务列表透出来源云端资源ID，支撑失败任务溯源举报"
+      },
+      {
+        "commit": "1688bc3900f2fe96be8823205c13f0c7eff6f9b4",
+        "author": "xiaojun5270",
+        "date": "2026-11-25 23:09:22",
+        "message": "fix(u2): 修复幼儿园签到 CSRF 提交、maxlogin.php 误判与表单解析"
+      },
+      {
+        "commit": "0cb17f9e6b859f49beac79d983e1d3ecae1275c6",
+        "author": "xylplm",
+        "date": "2026-11-25 13:34:41",
+        "message": "refactor 🔁: 站点配置开发环境变量更名MS_SITE_CONFIG_DEV_DIR, 厘清开发专属语义避免生产误设"
+      },
+      {
+        "commit": "50e4836f80ff478c8185d8ab2d5d9a5050d9bffd",
+        "author": "xylplm",
+        "date": "2026-11-25 13:30:15",
+        "message": "feat ✨: MS_SITE_CONFIG_DIR开发环境变量接管站点配置目录, 本地仓库直载且在线更新与手动上传自动禁用"
+      },
+      {
+        "commit": "cee05c9be724d9c8bc6b4207965eccc68d92c0f4",
+        "author": "xylplm",
+        "date": "2026-11-24 21:02:59",
+        "message": "feat ✨: 站点登录辅助loginAssist端点与login_assist继承合并, OCR端点限流与结果归一化, 补system.api缺失handler声明"
+      },
+      {
+        "commit": "4f5104748c1ca7f65d62e78e24dca687927d1ded",
+        "author": "xiaojun5270",
+        "date": "2026-11-23 22:58:37",
+        "message": "fix(btsite): URL 参数占位符 {keyword} 为空时跳过追加，避免 strict API 返回 400"
+      }
+    ]
+  },
+  {
     "version": "DEV_202611242220",
     "items": [
       {
@@ -125,17 +172,6 @@
         "author": "xylplm",
         "date": "2026-11-20 08:00:49",
         "message": "feat ✨: 贡献申报透传：修为页提交、我的申报与运维审核队列、审核"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611200035",
-    "items": [
-      {
-        "commit": "bd0a7604c5d0c6586a8408956f8cd9eb59d6d7d7",
-        "author": "liurongjie",
-        "date": "2026-11-20 00:34:53",
-        "message": "fix: 同步条目tmdb路径标记兜底, movie短路放开0值修复, upsert防0值覆盖"
       }
     ]
   }
