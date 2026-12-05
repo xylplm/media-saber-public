@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612051327",
+    "items": [
+      {
+        "commit": "4a3c8b7f6c0de57003b51d1d23d6f0188c1ad4f7",
+        "author": "liurongjie",
+        "date": "2026-12-05 13:27:19",
+        "message": "fix 🐛: 光鸭与139直链按有效期设置链接缓存，修复过期直链导致STRM播放403，同步上游quark_open撤回content_hash当SHA1"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612051209",
     "items": [
       {
@@ -149,35 +160,6 @@
         "author": "GateCross",
         "date": "2026-11-22 20:14:13",
         "message": "feat: 优化云盘上传后按主键直取文案上报 Hash 并支持刷流自动上传"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611202356",
-    "items": [
-      {
-        "commit": "ccb4b1420c18af6a63165c39a4b56e25696add4a",
-        "author": "liurongjie",
-        "date": "2026-11-20 23:53:16",
-        "message": "feat ✨: 消息渠道新增自定义Webhook类型, 支持请求方式/Header/请求体模板占位符"
-      },
-      {
-        "commit": "58721c353b5ac764aa82de51f6a798316445a62f",
-        "author": "liurongjie",
-        "date": "2026-11-20 23:42:42",
-        "message": "fix: 站点消息日期落库前规范化, 裸时间戳统一转日期文本"
-      },
-      {
-        "commit": "67ca37f500417524253ddcd931462c6ff41aed07",
-        "author": "xylplm",
-        "date": "2026-11-20 22:53:21",
-        "message": "feat ✨: 系统备份新增数据库工具检测安装, 一键完成工具安装修复/数据库连通检查/版本兼容确认"
-      },
-      {
-        "commit": "aba7d064adb599cb3b634412d0adfd72b69145c3",
-        "author": "xylplm",
-        "date": "2026-11-20 22:53:09",
-        "message": "fix 🐛: 系统备份非root容器直接给出处理指引不再空跑安装, 备份工具版本不符时清理旧缓存再重试"
       }
     ]
   }
