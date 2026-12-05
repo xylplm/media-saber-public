@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612051209",
+    "items": [
+      {
+        "commit": "cf7524403829bc1513bc44c4986ad6e3f2e3e992",
+        "author": "liurongjie",
+        "date": "2026-12-05 12:08:35",
+        "message": "feat ✨: WebDAV 驱动解析 oc:checksums 带出文件哈希，跨存储拷贝免下载秒传"
+      },
+      {
+        "commit": "15a4b44dad6eecf8eda82fc7aac9834c2c47c181",
+        "author": "liurongjie",
+        "date": "2026-12-05 10:35:13",
+        "message": "feat ✨: 云端存储失效通知与熔断，无可用115/123时云端优先订阅临时改用站点下载，恢复后自动还原"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612021628",
     "items": [
       {
@@ -161,17 +178,6 @@
         "author": "xylplm",
         "date": "2026-11-20 22:53:09",
         "message": "fix 🐛: 系统备份非root容器直接给出处理指引不再空跑安装, 备份工具版本不符时清理旧缓存再重试"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611200827",
-    "items": [
-      {
-        "commit": "12b80db934657103615b17915b789bb28bb94fe2",
-        "author": "xylplm",
-        "date": "2026-11-20 08:00:49",
-        "message": "feat ✨: 贡献申报透传：修为页提交、我的申报与运维审核队列、审核"
       }
     ]
   }
