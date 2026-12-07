@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612071339",
+    "items": [
+      {
+        "commit": "d32f9ffcb9a419cff29233f285d62c50c54bedac",
+        "author": "xylplm",
+        "date": "2026-12-07 13:38:38",
+        "message": "fix 🐛: 站点配置包导入超20MB被框架层MaxBytes拦成413空响应，提至70MB覆盖64MB上传上限"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612071111",
     "items": [
       {
@@ -149,17 +160,6 @@
         "author": "xylplm",
         "date": "2026-11-23 20:52:58",
         "message": "feat ✨: 识别词举报审核代理与运维接口，下线点踩代理与阈值链路"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611222135",
-    "items": [
-      {
-        "commit": "ad480947193cdf83cfb8d67e0eaf0647f92cbb09",
-        "author": "GateCross",
-        "date": "2026-11-22 21:35:08",
-        "message": "chore: 注释并清理工作台概览耗时采集代码"
       }
     ]
   }
