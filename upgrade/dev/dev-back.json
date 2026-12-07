@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612071111",
+    "items": [
+      {
+        "commit": "c8d49f2b8cff334eec999e7e8c4844d1d0387cb2",
+        "author": "liurongjie",
+        "date": "2026-12-07 11:10:24",
+        "message": "fix: 改名任务跳过上传原始路径刷新，修复Plex入库原名导致找不到文件"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612051327",
     "items": [
       {
@@ -149,17 +160,6 @@
         "author": "GateCross",
         "date": "2026-11-22 21:35:08",
         "message": "chore: 注释并清理工作台概览耗时采集代码"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611222016",
-    "items": [
-      {
-        "commit": "bb2eeceb421d2ec0b14632f768a035f0b14339b1",
-        "author": "GateCross",
-        "date": "2026-11-22 20:14:13",
-        "message": "feat: 优化云盘上传后按主键直取文案上报 Hash 并支持刷流自动上传"
       }
     ]
   }

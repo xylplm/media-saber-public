@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612071111",
+    "items": [
+      {
+        "commit": "77a309cdef0d2a5de49884bccaa8ca1484ac398e",
+        "author": "victor990310g",
+        "date": "2026-12-06 04:03:30",
+        "message": "fix 🐛: 云存储 Strm 生成与转存规则卡标题无端截断，改为按内容取宽"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612021628",
     "items": [
       {
@@ -113,23 +124,6 @@
         "author": "xylplm",
         "date": "2026-11-23 20:53:43",
         "message": "feat ✨: 识别词举报弹窗与运维审核页，下线点踩入口"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611202356",
-    "items": [
-      {
-        "commit": "6630918bc2e2281ffc76b8ddd6e15fa79684dbb5",
-        "author": "liurongjie",
-        "date": "2026-11-20 23:53:45",
-        "message": "feat ✨: 消息渠道新增自定义Webhook图标"
-      },
-      {
-        "commit": "cd65aee83247487bc16add6c365d6a607fea0e82",
-        "author": "xylplm",
-        "date": "2026-11-20 22:53:24",
-        "message": "feat ✨: 系统备份数据库工具检测安装按钮, 未就绪结论弹窗完整展示处理指引"
       }
     ]
   }
