@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612071602",
+    "items": [
+      {
+        "commit": "9508d2dbcc289533c9c57fe480a2260d9650b74a",
+        "author": "liurongjie",
+        "date": "2026-12-07 15:56:09",
+        "message": "perf: 关停Plex详情预取并抑制失效part重复回源与日志噪声"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612071339",
     "items": [
       {
@@ -149,17 +160,6 @@
         "author": "xylplm",
         "date": "2026-11-24 10:24:22",
         "message": "docs 📚: 云端识别词举报审核机制说明(表结构/状态机/预算键/点踩移除清单)"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611232101",
-    "items": [
-      {
-        "commit": "4d8b5569cfb9d9e9b6dcde944f19873007516236",
-        "author": "xylplm",
-        "date": "2026-11-23 20:52:58",
-        "message": "feat ✨: 识别词举报审核代理与运维接口，下线点踩代理与阈值链路"
       }
     ]
   }
