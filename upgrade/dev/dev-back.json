@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612081905",
+    "items": [
+      {
+        "commit": "ba4dfb67446d8ec80a68652af1aa6a8692755c79",
+        "author": "liurongjie",
+        "date": "2026-12-08 19:05:27",
+        "message": "perf: Plex children大体STRM增强转异步，首屏返原始体后台补缓存"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612071602",
     "items": [
       {
@@ -143,23 +154,6 @@
         "author": "xylplm",
         "date": "2026-11-24 14:12:07",
         "message": "feat ✨: 仅云端订阅改为绝对语义并纳入等级权限, 失败不再退回站点自动重试云端"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241155",
-    "items": [
-      {
-        "commit": "8aea6a572b0250a20af4348ff20d92aba67ecb42",
-        "author": "GateCross",
-        "date": "2026-11-24 11:54:05",
-        "message": "chore: 删除云存储与 ED2K HASH 上报插件"
-      },
-      {
-        "commit": "c17256ce3ddf37dd297505d9e01ef10c83ae0eae",
-        "author": "xylplm",
-        "date": "2026-11-24 10:24:22",
-        "message": "docs 📚: 云端识别词举报审核机制说明(表结构/状态机/预算键/点踩移除清单)"
       }
     ]
   }
