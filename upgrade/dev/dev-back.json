@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612091208",
+    "items": [
+      {
+        "commit": "5ae95bc4ba40e0923e09efd781f67c7c73e0343c",
+        "author": "俊臣",
+        "date": "2026-12-09 11:55:23",
+        "message": "fix 🐛: 存储日志脱敏,避免明文输出 115 access_token/refresh_token"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612081905",
     "items": [
       {
@@ -137,23 +148,6 @@
         "author": "xylplm",
         "date": "2026-11-24 16:16:21",
         "message": "fix 🐛: 制作组识别多命中改按位置聚合, 修复剧名撞组名被拼接误报(如Dream@UBWEB)"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241530",
-    "items": [
-      {
-        "commit": "34f53e147ddf2afe23481fa78e5ac401fdc771ee",
-        "author": "GateCross",
-        "date": "2026-11-24 15:28:56",
-        "message": "fix: cs_hash上报文案改为按主键直取优先，修复RSS兜底反查退化为文件名"
-      },
-      {
-        "commit": "4b58deca4b291230967aec96f018da6857d3e05a",
-        "author": "xylplm",
-        "date": "2026-11-24 14:12:07",
-        "message": "feat ✨: 仅云端订阅改为绝对语义并纳入等级权限, 失败不再退回站点自动重试云端"
       }
     ]
   }
