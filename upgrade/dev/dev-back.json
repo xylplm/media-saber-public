@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612141520",
+    "items": [
+      {
+        "commit": "9fb9a76f43e2567891ff7e92d7581b6bd080de41",
+        "author": "liurongjie",
+        "date": "2026-12-14 15:18:25",
+        "message": "fix: 上报无副标题时用TMDB中文名加季集兜底"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612091208",
     "items": [
       {
@@ -137,17 +148,6 @@
         "author": "GateCross",
         "date": "2026-11-24 21:43:02",
         "message": "fix: 优化系统异步更新流程、防重入锁与升级脚本落盘顺序"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241615",
-    "items": [
-      {
-        "commit": "29fd7a92743257aa0e10346d33b4b7729434e652",
-        "author": "xylplm",
-        "date": "2026-11-24 16:16:21",
-        "message": "fix 🐛: 制作组识别多命中改按位置聚合, 修复剧名撞组名被拼接误报(如Dream@UBWEB)"
       }
     ]
   }
