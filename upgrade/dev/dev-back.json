@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612151530",
+    "items": [
+      {
+        "commit": "6e16e705e833b5448b8700325bde376232e6f990",
+        "author": "xylplm",
+        "date": "2026-12-15 15:27:34",
+        "message": "feat ✨: 云资源中文描述生成器与批量补齐任务,上报兜底升级,单个补齐预览端点"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612141520",
     "items": [
       {
@@ -137,17 +148,6 @@
         "author": "xiaojun5270",
         "date": "2026-11-23 22:58:37",
         "message": "fix(btsite): URL 参数占位符 {keyword} 为空时跳过追加，避免 strict API 返回 400"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611242220",
-    "items": [
-      {
-        "commit": "83078827bfee127ace5783b0b0b271f7ccafc709",
-        "author": "GateCross",
-        "date": "2026-11-24 21:43:02",
-        "message": "fix: 优化系统异步更新流程、防重入锁与升级脚本落盘顺序"
       }
     ]
   }
