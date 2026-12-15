@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612151653",
+    "items": [
+      {
+        "commit": "b980e6ea29e06d5f48085819c310b4a391c493d6",
+        "author": "xylplm",
+        "date": "2026-12-15 16:41:44",
+        "message": "feat ✨: 描述补齐弹窗跨部署锁提示,他部署运行时禁启动"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612151530",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "xylplm",
         "date": "2026-11-24 14:12:21",
         "message": "feat ✨: 订阅卡片显示资源来源徽标, 资源来源选项按等级权限显示, 运维支持按人授权业务权限"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241155",
-    "items": [
-      {
-        "commit": "d22d449af9da36b5b9c739c43bf3d4e5bbccfb5f",
-        "author": "GateCross",
-        "date": "2026-11-24 11:54:17",
-        "message": "chore: 删除 HASH 上报插件图标"
       }
     ]
   }
