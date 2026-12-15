@@ -1,5 +1,52 @@
 [
   {
+    "version": "DEV_202612152214",
+    "items": [
+      {
+        "commit": "c9a20146b162b70a15c883167e32f37dc60917c0",
+        "author": "GateCross",
+        "date": "2026-12-15 22:08:37",
+        "message": "fix: 修复内置浏览器过盾阻塞问题并优化安装与进程回收"
+      },
+      {
+        "commit": "842b8fc90fbd139a62e6b2483c067af310df43d6",
+        "author": "xylplm",
+        "date": "2026-12-15 21:00:11",
+        "message": "chore 🔧: 移除临时语言补数脚本,历史数据补数已完成"
+      },
+      {
+        "commit": "3965531925803eb5d1057ccb17ce0a1142445726",
+        "author": "xylplm",
+        "date": "2026-12-15 20:47:03",
+        "message": "feat ✨: csreport语言补数工具langbackfill,复用mediainfo词表只补缺失幂等可重跑"
+      },
+      {
+        "commit": "ce9125d237a1b9ae9da71013addefcbc02c63354",
+        "author": "xylplm",
+        "date": "2026-12-15 19:10:03",
+        "message": "fix 🐛: csreport 探测与描述生成移至确认上报分支,生成失败提前终止省全哈希读取,README补参数说明"
+      },
+      {
+        "commit": "3f3fc8b6ac729a2d424f7b2c95c71e5ce8eb7d59",
+        "author": "xylplm",
+        "date": "2026-12-15 19:05:30",
+        "message": "feat ✨: csreport 上报前 ffprobe 探测媒体信息,随上报携带参与规格筛选"
+      },
+      {
+        "commit": "a8798ca0721eb7e235aeb50cb7e02a344c9e574e",
+        "author": "xylplm",
+        "date": "2026-12-15 19:01:21",
+        "message": "feat ✨: csreport 上报携带生成描述,新增按文件名描述生成端点"
+      },
+      {
+        "commit": "37db83469c49c571b255fa0a2dc9fd7a8de78e31",
+        "author": "GateCross",
+        "date": "2026-12-15 17:33:07",
+        "message": "feat: 新增内置浏览器按需下载与嵌入式过盾支持"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612151653",
     "items": [
       {
@@ -95,23 +142,6 @@
         "author": "liurongjie",
         "date": "2026-12-05 13:27:19",
         "message": "fix 🐛: 光鸭与139直链按有效期设置链接缓存，修复过期直链导致STRM播放403，同步上游quark_open撤回content_hash当SHA1"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612051209",
-    "items": [
-      {
-        "commit": "cf7524403829bc1513bc44c4986ad6e3f2e3e992",
-        "author": "liurongjie",
-        "date": "2026-12-05 12:08:35",
-        "message": "feat ✨: WebDAV 驱动解析 oc:checksums 带出文件哈希，跨存储拷贝免下载秒传"
-      },
-      {
-        "commit": "15a4b44dad6eecf8eda82fc7aac9834c2c47c181",
-        "author": "liurongjie",
-        "date": "2026-12-05 10:35:13",
-        "message": "feat ✨: 云端存储失效通知与熔断，无可用115/123时云端优先订阅临时改用站点下载，恢复后自动还原"
       }
     ]
   }

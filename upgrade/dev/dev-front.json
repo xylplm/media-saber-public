@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612152214",
+    "items": [
+      {
+        "commit": "4d8b975b4d2a2bd744a1753343ce8feae239b579",
+        "author": "GateCross",
+        "date": "2026-12-15 22:08:41",
+        "message": "fix: 修复内置浏览器组件错误重复提示与开关状态同步"
+      },
+      {
+        "commit": "189b977a3a89ec138662a5dc8eedd11f1f030d01",
+        "author": "GateCross",
+        "date": "2026-12-15 17:33:08",
+        "message": "feat: 新增内置浏览器组件管理与过盾服务配置"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612151653",
     "items": [
       {
@@ -113,17 +130,6 @@
         "author": "GateCross",
         "date": "2026-11-24 16:14:37",
         "message": "fix: 优化云端资源表格列宽与固定列遮挡并移除新发布标识"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241530",
-    "items": [
-      {
-        "commit": "e42dfc00512800775404bef7dbd43fcc18bfaf16",
-        "author": "xylplm",
-        "date": "2026-11-24 14:12:21",
-        "message": "feat ✨: 订阅卡片显示资源来源徽标, 资源来源选项按等级权限显示, 运维支持按人授权业务权限"
       }
     ]
   }
