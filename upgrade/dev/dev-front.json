@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612152241",
+    "items": [
+      {
+        "commit": "4dc400c3d614ef0910df37f40da89fae06f79e15",
+        "author": "GateCross",
+        "date": "2026-12-15 22:40:32",
+        "message": "docs: 按中文注释规范整理内置浏览器组件注释"
+      },
+      {
+        "commit": "b980e6ea29e06d5f48085819c310b4a391c493d6",
+        "author": "xylplm",
+        "date": "2026-12-15 16:41:44",
+        "message": "feat ✨: 描述补齐弹窗跨部署锁提示,他部署运行时禁启动"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612152214",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "xylplm",
         "date": "2026-11-24 20:29:33",
         "message": "fix 🐛: 修复贡献申报审核弹窗填完额度点确认没反应"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611241615",
-    "items": [
-      {
-        "commit": "31c72726ff639d6566b126b394b184906d9bdea5",
-        "author": "GateCross",
-        "date": "2026-11-24 16:14:37",
-        "message": "fix: 优化云端资源表格列宽与固定列遮挡并移除新发布标识"
       }
     ]
   }
