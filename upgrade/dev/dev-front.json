@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161442",
+    "items": [
+      {
+        "commit": "dadf9be36932fcfe0c8e44883d913b0ce31fbd69",
+        "author": "GateCross",
+        "date": "2026-12-16 14:42:12",
+        "message": "style: 将 RSS 卡片资源来源徽标与海报置于同一左侧列避免重叠"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161423",
     "items": [
       {
@@ -107,29 +118,6 @@
         "author": "victor990310g",
         "date": "2026-12-06 04:03:30",
         "message": "fix 🐛: 云存储 Strm 生成与转存规则卡标题无端截断，改为按内容取宽"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612021628",
-    "items": [
-      {
-        "commit": "8fe63f0dcae1ee47008979d875620d9edf478e53",
-        "author": "xylplm",
-        "date": "2026-12-02 14:04:38",
-        "message": "feat ✨: 任务卡支持失败云端资源快捷举报与查看资源，云端资源页支持csHashId深链"
-      },
-      {
-        "commit": "22aa107b3663c3f3ce7cdfbbc5a47aa784802d63",
-        "author": "xylplm",
-        "date": "2026-12-02 10:58:55",
-        "message": "deps 📦: 前端依赖升级至 Angular 22.3 及最新兼容版本"
-      },
-      {
-        "commit": "366cd309bd9b962fb2c990b19b5e6b18ae5293e4",
-        "author": "xylplm",
-        "date": "2026-11-24 21:03:08",
-        "message": "feat ✨: 站点表单两步验证密钥实时预览与倒计时, 配错密钥当场可见"
       }
     ]
   }
