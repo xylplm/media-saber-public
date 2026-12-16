@@ -1,0 +1,227 @@
+name: build-ffprobe-lite
+
+on:
+  workflow_dispatch:
+    inputs:
+      ffmpeg_version:
+        description: 'FFmpeg 源码版本号（如 7.1.1）'
+        required: false
+        default: '7.1.1'
+        type: string
+      release_tag:
+        description: 'Release Tag（留空默认 ffprobe-lite-<ffmpeg_version>）'
+        required: false
+        default: ''
+        type: string
+
+jobs:
+  build:
+    runs-on: ${{ matrix.runner }}
+    container:
+      image: alpine:3.23
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-latest
+            expected_machine: '3e00'
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+            expected_machine: 'b700'
+    env:
+      FFMPEG_VERSION: ${{ inputs.ffmpeg_version || '7.1.1' }}
+
+    steps:
+      - name: 安装编译依赖
+        shell: sh
+        run: |
+          set -eu
+          apk add --no-cache \
+            build-base \
+            pkgconf \
+            nasm \
+            yasm \
+            xz \
+            curl \
+            ca-certificates \
+            binutils \
+            zlib-dev \
+            zlib-static \
+            openssl-dev \
+            openssl-libs-static
+
+      - name: 下载并解压 FFmpeg 源码
+        shell: sh
+        run: |
+          set -eu
+          curl -fsSL "https://ffmpeg.org/releases/ffmpeg-${FFMPEG_VERSION}.tar.xz" -o ffmpeg.tar.xz
+          mkdir -p src
+          tar -xJf ffmpeg.tar.xz -C src --strip-components=1
+          rm -f ffmpeg.tar.xz
+
+      - name: 配置裁剪并静态编译 ffprobe
+        shell: sh
+        run: |
+          set -eu
+          cd src
+          ./configure \
+            --disable-everything \
+            --disable-all \
+            --disable-doc \
+            --disable-debug \
+            --disable-autodetect \
+            --enable-small \
+            --enable-static \
+            --disable-shared \
+            --enable-version3 \
+            --enable-avutil \
+            --enable-avcodec \
+            --enable-avformat \
+            --enable-ffprobe \
+            --enable-zlib \
+            --enable-openssl \
+            --enable-network \
+            --pkg-config-flags="--static" \
+            --extra-cflags="-Os -ffunction-sections -fdata-sections" \
+            --extra-ldflags="-static -Wl,--gc-sections" \
+            --enable-protocol=file,http,https,tcp,tls,httpproxy,crypto,data \
+            --enable-demuxer=matroska,mov,mpegts,mpegps,avi,asf,flv,rm,wtv,hls \
+            --enable-parser=h264,hevc,av1,vp9,vp8,mpeg4video,mpegvideo,vc1,mjpeg,aac,aac_latm,ac3,dca,mlp,flac,opus,mpegaudio,vorbis,dvbsub,dvdsub \
+            --enable-decoder=h264,hevc,av1,vp9,vp8,mpeg2video,mpeg4,vc1,wmv3,rv40,mjpeg,aac,aac_latm,ac3,eac3,dca,truehd,mlp,flac,opus,mp3,mp2,vorbis,pcm_s16le,pcm_s24le,pcm_bluray,pcm_dvd,wmav2,cook,subrip,ass,ssa,webvtt,mov_text,pgssub,dvdsub,dvbsub,srt,text \
+            --enable-bsf=h264_mp4toannexb,hevc_mp4toannexb,aac_adtstoasc,extract_extradata,dca_core
+          make -j"$(nproc)" ffprobe
+          strip --strip-all ffprobe
+
+      - name: 静态链接、架构与能力验收
+        shell: sh
+        run: |
+          set -eu
+          BIN="src/ffprobe"
+
+          # 校验纯静态 ELF（无 PT_INTERP 动态链接器段）
+          if readelf -l "$BIN" | grep -q INTERP; then
+            echo "错误：ffprobe 不是纯静态二进制"
+            readelf -l "$BIN"
+            exit 1
+          fi
+
+          # 架构守卫：校验 ELF e_machine 与目标架构一致（x86_64=3e00 / aarch64=b700）
+          ACTUAL_MACHINE="$(dd if="$BIN" bs=1 skip=18 count=2 2>/dev/null | od -An -tx1 | tr -d ' \n')"
+          if [ "$ACTUAL_MACHINE" != "${{ matrix.expected_machine }}" ]; then
+            echo "架构不匹配: e_machine=${ACTUAL_MACHINE}, expected=${{ matrix.expected_machine }}"
+            exit 1
+          fi
+
+          # 校验版本输出符合后端 probe.VerifyVersion 解析约定
+          VERSION_LINE="$("$BIN" -version | head -n 1)"
+          echo "ffprobe version line: $VERSION_LINE"
+          echo "$VERSION_LINE" | grep -q "ffprobe version"
+
+          # 校验核心协议、容器与解码器已编入
+          "$BIN" -hide_banner -protocols | grep -qw https
+          "$BIN" -hide_banner -demuxers | grep -q matroska
+          "$BIN" -hide_banner -demuxers | grep -q mpegts
+          "$BIN" -hide_banner -decoders | grep -qw hevc
+          "$BIN" -hide_banner -decoders | grep -qw av1
+          "$BIN" -hide_banner -decoders | grep -qw truehd
+
+          mkdir -p dist
+          cp "$BIN" "dist/ffprobe-linux-${{ matrix.arch }}"
+          chmod 755 "dist/ffprobe-linux-${{ matrix.arch }}"
+
+          SIZE_BYTES="$(wc -c < "dist/ffprobe-linux-${{ matrix.arch }}" | tr -d ' ')"
+          echo "产物大小: ${SIZE_BYTES} bytes"
+          ls -lh "dist/ffprobe-linux-${{ matrix.arch }}"
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v7
+        with:
+          name: ffprobe-linux-${{ matrix.arch }}
+          path: dist/ffprobe-linux-${{ matrix.arch }}
+          if-no-files-found: error
+
+  release:
+    runs-on: ubuntu-latest
+    needs: [ build ]
+    env:
+      FFMPEG_VERSION: ${{ inputs.ffmpeg_version || '7.1.1' }}
+      INPUT_RELEASE_TAG: ${{ inputs.release_tag }}
+
+    steps:
+      - name: 下载 amd64 产物
+        uses: actions/download-artifact@v8
+        with:
+          name: ffprobe-linux-amd64
+          path: release
+
+      - name: 下载 arm64 产物
+        uses: actions/download-artifact@v8
+        with:
+          name: ffprobe-linux-arm64
+          path: release
+
+      - name: 生成校验和与 Release 说明
+        run: |
+          set -euo pipefail
+          chmod +x release/ffprobe-linux-amd64 release/ffprobe-linux-arm64
+
+          (
+            cd release
+            sha256sum ffprobe-linux-amd64 ffprobe-linux-arm64 > SHA256SUMS.txt
+          )
+
+          AMD64_SIZE="$(ls -lh release/ffprobe-linux-amd64 | awk '{print $5}')"
+          AMD64_BYTES="$(stat -c%s release/ffprobe-linux-amd64)"
+          ARM64_SIZE="$(ls -lh release/ffprobe-linux-arm64 | awk '{print $5}')"
+          ARM64_BYTES="$(stat -c%s release/ffprobe-linux-arm64)"
+          AMD64_SHA256="$(awk '/ffprobe-linux-amd64$/ {print $1}' release/SHA256SUMS.txt)"
+          ARM64_SHA256="$(awk '/ffprobe-linux-arm64$/ {print $1}' release/SHA256SUMS.txt)"
+
+          cat > release_notes.md << EOF
+          # ffprobe 极简静态构建（FFmpeg ${FFMPEG_VERSION}）
+
+          面向 MediaSaber 媒体信息探测场景（仅 \`-show_streams -show_format -of json\` 元数据读取）裁剪的 Alpine musl 纯静态 \`ffprobe\`。
+
+          ## 产物信息
+
+          | 架构 | 文件名 | 大小 | SHA256 |
+          | :--- | :--- | :--- | :--- |
+          | linux/amd64 | \`ffprobe-linux-amd64\` | ${AMD64_SIZE} (${AMD64_BYTES} bytes) | \`${AMD64_SHA256}\` |
+          | linux/arm64 | \`ffprobe-linux-arm64\` | ${ARM64_SIZE} (${ARM64_BYTES} bytes) | \`${ARM64_SHA256}\` |
+
+          ## 裁剪范围
+
+          - **基础配置**：禁用 \`ffmpeg\` 主程序、所有 encoder、所有 muxer、\`libavfilter\` / \`libavdevice\` / \`libswscale\` / \`libswresample\` 与外部重型编码库，开启 \`--enable-small\` 与段回收（\`-Os -ffunction-sections -fdata-sections -Wl,--gc-sections\`）并执行 \`strip --strip-all\`
+          - **协议支持**：\`file\`、\`http\`、\`https\`（静态链接 OpenSSL + zlib）、\`tcp\`、\`tls\`、\`httpproxy\`、\`crypto\`、\`data\`
+          - **容器 Demuxer**：\`matroska\`（mkv/webm）、\`mov\`（mp4/m4v/mov）、\`mpegts\`（ts/m2ts）、\`mpegps\`（mpg/mpeg）、\`avi\`、\`asf\`（wmv）、\`flv\`、\`rm\`（rmvb）、\`wtv\`、\`hls\`
+          - **核心流 Parser / Decoder**：覆盖 H.264 / HEVC / AV1 / VP9 / VP8 / MPEG2 / VC1 视频头与 HDR/Dolby Vision 参数解析，AAC / AC3 / EAC3 / DTS(DCA) / TrueHD / FLAC / Opus / MP3 / PCM 音轨，以及常见文本与图形字幕（SRT / ASS / WebVTT / PGS / DVDSub / DVBSub）
+          EOF
+
+      - name: 创建或更新 GitHub Release 并上传产物
+        env:
+          GH_TOKEN: ${{ secrets.PERSON_ACCESS_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="${INPUT_RELEASE_TAG:-ffprobe-lite-${FFMPEG_VERSION}}"
+
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              release/ffprobe-linux-amd64 \
+              release/ffprobe-linux-arm64 \
+              release/SHA256SUMS.txt \
+              --clobber \
+              --repo "${{ github.repository }}"
+            gh release edit "$TAG" \
+              --title "$TAG" \
+              --notes-file release_notes.md \
+              --repo "${{ github.repository }}"
+          else
+            gh release create "$TAG" \
+              release/ffprobe-linux-amd64 \
+              release/ffprobe-linux-arm64 \
+              release/SHA256SUMS.txt \
+              --title "$TAG" \
+              --notes-file release_notes.md \
+              --repo "${{ github.repository }}"
+          fi
