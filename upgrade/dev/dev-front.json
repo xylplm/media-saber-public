@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161019",
+    "items": [
+      {
+        "commit": "461df5050311f337da534eec7db2b4ff8101a495",
+        "author": "GateCross",
+        "date": "2026-12-16 09:53:58",
+        "message": "fix: 优化云端资源页筛选栏对齐并固定桌面端表格列宽消除水平滚动条"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612160916",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "GateCross",
         "date": "2026-11-24 22:45:24",
         "message": "fix: 优化云端资源探测规格为其他时回退展示分辨率"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611242231",
-    "items": [
-      {
-        "commit": "a8e22ac834a4469f2eef8ffe15b9b9e8f8b36d5a",
-        "author": "GateCross",
-        "date": "2026-11-24 22:30:23",
-        "message": "fix: 优化云端资源列表分辨率标签优先展示探测规格"
       }
     ]
   }
