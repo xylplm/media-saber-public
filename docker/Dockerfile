@@ -36,25 +36,34 @@ ENV MS_PORT="8888" \
 
 WORKDIR /app
 
-# 内置 ffprobe 静态副本（glibc/musl 通吃）：容器开箱即用（跑在 GitHub Actions 构建
-# 机上直连源站无碍）。后端只检测不安装，解析链：显式配置 → PATH → 托管副本(卷) →
-# /app/bundled 内置。
+# 内置极简静态版 ffprobe（Alpine musl 纯静态，仅保留媒体元数据探测所需协议/容器/解码器，
+# 约 9–11 MB，压缩镜像层约 4–5 MB，由 build_ffprobe_lite.yml 编译发布）：容器开箱即用。
+# 后端只检测不安装，解析链：显式配置 → PATH → 托管副本(卷) → /app/bundled 内置。
 # 注意：TARGETARCH 在文件顶部已裸声明（自动取构建平台值）。此处严禁写成
 # `ARG TARGETARCH=amd64`——带默认值的重声明会覆盖平台自动值，导致 arm64 镜像
 # 里混入 amd64 产物（2026-11-06 ffprobe 内置提交引入，ARM 真机 Exec format error 崩溃）。
+ARG FFPROBE_LITE_TAG=ffprobe-lite-7.1.1
 RUN set -ex \
-    && apk add --no-cache xz ca-certificates wget \
+    && apk add --no-cache ca-certificates wget \
     && case "${TARGETARCH}" in \
-        amd64) FF_URL="https://johnvansickle.com/ffmpeg/releases/ffmpeg-7.0.2-amd64-static.tar.xz" ;; \
-        arm64) FF_URL="https://johnvansickle.com/ffmpeg/releases/ffmpeg-7.0.2-arm64-static.tar.xz" ;; \
+        amd64) \
+            FF_URL="https://github.com/xylplm/media-saber-public/releases/download/${FFPROBE_LITE_TAG}/ffprobe-linux-amd64"; \
+            FF_SHA256="d5ff0c442bbe9d3b8c8b0139b1a8f85411762bde771c180450c22935d18e86f7" ;; \
+        arm64) \
+            FF_URL="https://github.com/xylplm/media-saber-public/releases/download/${FFPROBE_LITE_TAG}/ffprobe-linux-arm64"; \
+            FF_SHA256="a8931cf7f481ff262992448c3a2e30dfa4478e228876963ee9da14e422609e4b" ;; \
         *) echo "unsupported TARGETARCH: ${TARGETARCH}" && exit 1 ;; \
     esac \
-    && wget -qO /tmp/ffprobe.tar.xz "${FF_URL}" \
-    && tar -xJf /tmp/ffprobe.tar.xz -C /tmp \
     && mkdir -p /app/bundled \
-    && mv /tmp/ffmpeg-7.0.2-*-static/ffprobe /app/bundled/ffprobe_${TARGETARCH} \
-    && chmod 755 /app/bundled/ffprobe_${TARGETARCH} \
-    && rm -rf /tmp/ffprobe.tar.xz /tmp/ffmpeg-7.0.2-*-static
+    && wget -qO "/app/bundled/ffprobe_${TARGETARCH}" "${FF_URL}" \
+    && echo "${FF_SHA256}  /app/bundled/ffprobe_${TARGETARCH}" | sha256sum -c - \
+    && M=$(dd if="/app/bundled/ffprobe_${TARGETARCH}" bs=1 skip=18 count=2 2>/dev/null | od -An -tx1 | tr -d ' \n') \
+    && case "${M}:${TARGETARCH}" in \
+        3e00:amd64 | b700:arm64) ;; \
+        *) echo "arch mismatch: ffprobe e_machine=${M} TARGETARCH=${TARGETARCH}" && exit 1 ;; \
+    esac \
+    && chmod 755 "/app/bundled/ffprobe_${TARGETARCH}" \
+    && apk del wget
 
 COPY msaber-back-${TARGETARCH}/dist/linux/${TARGETARCH}/mediaSaber /app/mediaSaber
 COPY msaber-back-${TARGETARCH}/etc/media_saber.template.yaml /app/etc/media_saber.yaml
