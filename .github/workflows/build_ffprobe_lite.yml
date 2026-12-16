@@ -17,8 +17,6 @@ on:
 jobs:
   build:
     runs-on: ${{ matrix.runner }}
-    container:
-      image: alpine:3.23
     strategy:
       fail-fast: false
       matrix:
@@ -33,10 +31,16 @@ jobs:
       FFMPEG_VERSION: ${{ inputs.ffmpeg_version || '7.1.1' }}
 
     steps:
-      - name: 安装编译依赖
-        shell: sh
+      - name: 在 Alpine 3.23 容器内静态编译并验收 ffprobe
         run: |
-          set -eu
+          set -euo pipefail
+          mkdir -p dist
+          docker run --rm -i \
+            -e FFMPEG_VERSION \
+            -e TARGET_ARCH="${{ matrix.arch }}" \
+            -e EXPECTED_MACHINE="${{ matrix.expected_machine }}" \
+            -v "$PWD/dist:/out" \
+            alpine:3.23 sh -eu << 'EOF'
           apk add --no-cache \
             build-base \
             pkgconf \
@@ -51,20 +55,12 @@ jobs:
             openssl-dev \
             openssl-libs-static
 
-      - name: 下载并解压 FFmpeg 源码
-        shell: sh
-        run: |
-          set -eu
-          curl -fsSL "https://ffmpeg.org/releases/ffmpeg-${FFMPEG_VERSION}.tar.xz" -o ffmpeg.tar.xz
-          mkdir -p src
-          tar -xJf ffmpeg.tar.xz -C src --strip-components=1
-          rm -f ffmpeg.tar.xz
+          mkdir -p /tmp/build/src
+          curl -fsSL "https://ffmpeg.org/releases/ffmpeg-${FFMPEG_VERSION}.tar.xz" -o /tmp/build/ffmpeg.tar.xz
+          tar -xJf /tmp/build/ffmpeg.tar.xz -C /tmp/build/src --strip-components=1
+          rm -f /tmp/build/ffmpeg.tar.xz
 
-      - name: 配置裁剪并静态编译 ffprobe
-        shell: sh
-        run: |
-          set -eu
-          cd src
+          cd /tmp/build/src
           ./configure \
             --disable-everything \
             --disable-all \
@@ -93,11 +89,7 @@ jobs:
           make -j"$(nproc)" ffprobe
           strip --strip-all ffprobe
 
-      - name: 静态链接、架构与能力验收
-        shell: sh
-        run: |
-          set -eu
-          BIN="src/ffprobe"
+          BIN="/tmp/build/src/ffprobe"
 
           # 校验纯静态 ELF（无 PT_INTERP 动态链接器段）
           if readelf -l "$BIN" | grep -q INTERP; then
@@ -108,8 +100,8 @@ jobs:
 
           # 架构守卫：校验 ELF e_machine 与目标架构一致（x86_64=3e00 / aarch64=b700）
           ACTUAL_MACHINE="$(dd if="$BIN" bs=1 skip=18 count=2 2>/dev/null | od -An -tx1 | tr -d ' \n')"
-          if [ "$ACTUAL_MACHINE" != "${{ matrix.expected_machine }}" ]; then
-            echo "架构不匹配: e_machine=${ACTUAL_MACHINE}, expected=${{ matrix.expected_machine }}"
+          if [ "$ACTUAL_MACHINE" != "${EXPECTED_MACHINE}" ]; then
+            echo "架构不匹配: e_machine=${ACTUAL_MACHINE}, expected=${EXPECTED_MACHINE}"
             exit 1
           fi
 
@@ -126,13 +118,14 @@ jobs:
           "$BIN" -hide_banner -decoders | grep -qw av1
           "$BIN" -hide_banner -decoders | grep -qw truehd
 
-          mkdir -p dist
-          cp "$BIN" "dist/ffprobe-linux-${{ matrix.arch }}"
-          chmod 755 "dist/ffprobe-linux-${{ matrix.arch }}"
+          OUT_FILE="/out/ffprobe-linux-${TARGET_ARCH}"
+          cp "$BIN" "$OUT_FILE"
+          chmod 755 "$OUT_FILE"
 
-          SIZE_BYTES="$(wc -c < "dist/ffprobe-linux-${{ matrix.arch }}" | tr -d ' ')"
+          SIZE_BYTES="$(wc -c < "$OUT_FILE" | tr -d ' ')"
           echo "产物大小: ${SIZE_BYTES} bytes"
-          ls -lh "dist/ffprobe-linux-${{ matrix.arch }}"
+          ls -lh "$OUT_FILE"
+          EOF
 
       - name: 上传构建产物
         uses: actions/upload-artifact@v7
