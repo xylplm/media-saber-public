@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161423",
+    "items": [
+      {
+        "commit": "c8b6869ccc3fddc4f17bdd46e3b21e45f55b4477",
+        "author": "GateCross",
+        "date": "2026-12-16 14:22:40",
+        "message": "style: 将 RSS 卡片资源来源徽标移回左上角"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161230",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "xylplm",
         "date": "2026-11-24 21:03:08",
         "message": "feat ✨: 站点表单两步验证密钥实时预览与倒计时, 配错密钥当场可见"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611242319",
-    "items": [
-      {
-        "commit": "e1c016f6861c4558edd194b633f1f085f70c06e5",
-        "author": "GateCross",
-        "date": "2026-11-24 23:18:47",
-        "message": "fix: 修复首页 Hash 贡献榜境界条窄卡溢出与挤压"
       }
     ]
   }
