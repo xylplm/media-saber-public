@@ -1,5 +1,220 @@
 [
   {
+    "version": "3.0_202612161452",
+    "items": [
+      {
+        "commit": "0cd044d36a33d39e3ea0708633653df43fb9fb3e",
+        "author": "GateCross",
+        "date": "2026-12-16 12:27:03",
+        "message": "fix: 修复云端资源按需取料未规范化 ed2k 文件名空格的问题"
+      },
+      {
+        "commit": "04bdb504174931b38863453a5519f6475b140ecf",
+        "author": "GateCross",
+        "date": "2026-12-16 09:15:37",
+        "message": "fix: 移除云存储列目录异常写入整理失败列表的逻辑"
+      },
+      {
+        "commit": "4cb2917976874824f8f661e53b20b8ce445875d4",
+        "author": "GateCross",
+        "date": "2026-12-15 22:40:23",
+        "message": "chore: 按中文注释规范整理内置浏览器模块注释并调整求解成功日志为 debug"
+      },
+      {
+        "commit": "66673fb665ce71dc506b7df706ca81b56fd04c20",
+        "author": "GateCross",
+        "date": "2026-12-15 22:33:49",
+        "message": "fix: 修复内置浏览器 Xvfb 硬编码 xkbcomp 路径导致启动失败"
+      },
+      {
+        "commit": "c9a20146b162b70a15c883167e32f37dc60917c0",
+        "author": "GateCross",
+        "date": "2026-12-15 22:08:37",
+        "message": "fix: 修复内置浏览器过盾阻塞问题并优化安装与进程回收"
+      },
+      {
+        "commit": "842b8fc90fbd139a62e6b2483c067af310df43d6",
+        "author": "xylplm",
+        "date": "2026-12-15 21:00:11",
+        "message": "chore 🔧: 移除临时语言补数脚本,历史数据补数已完成"
+      },
+      {
+        "commit": "3965531925803eb5d1057ccb17ce0a1142445726",
+        "author": "xylplm",
+        "date": "2026-12-15 20:47:03",
+        "message": "feat ✨: csreport语言补数工具langbackfill,复用mediainfo词表只补缺失幂等可重跑"
+      },
+      {
+        "commit": "ce9125d237a1b9ae9da71013addefcbc02c63354",
+        "author": "xylplm",
+        "date": "2026-12-15 19:10:03",
+        "message": "fix 🐛: csreport 探测与描述生成移至确认上报分支,生成失败提前终止省全哈希读取,README补参数说明"
+      },
+      {
+        "commit": "3f3fc8b6ac729a2d424f7b2c95c71e5ce8eb7d59",
+        "author": "xylplm",
+        "date": "2026-12-15 19:05:30",
+        "message": "feat ✨: csreport 上报前 ffprobe 探测媒体信息,随上报携带参与规格筛选"
+      },
+      {
+        "commit": "a8798ca0721eb7e235aeb50cb7e02a344c9e574e",
+        "author": "xylplm",
+        "date": "2026-12-15 19:01:21",
+        "message": "feat ✨: csreport 上报携带生成描述,新增按文件名描述生成端点"
+      },
+      {
+        "commit": "37db83469c49c571b255fa0a2dc9fd7a8de78e31",
+        "author": "GateCross",
+        "date": "2026-12-15 17:33:07",
+        "message": "feat: 新增内置浏览器按需下载与嵌入式过盾支持"
+      },
+      {
+        "commit": "a99c69a43b8e0170fc0629287d78daf49903372d",
+        "author": "xylplm",
+        "date": "2026-12-15 16:41:38",
+        "message": "feat ✨: 描述补齐任务接入跨部署锁,启动抢锁循环续期状态透持有者"
+      },
+      {
+        "commit": "6e16e705e833b5448b8700325bde376232e6f990",
+        "author": "xylplm",
+        "date": "2026-12-15 15:27:34",
+        "message": "feat ✨: 云资源中文描述生成器与批量补齐任务,上报兜底升级,单个补齐预览端点"
+      },
+      {
+        "commit": "9fb9a76f43e2567891ff7e92d7581b6bd080de41",
+        "author": "liurongjie",
+        "date": "2026-12-14 15:18:25",
+        "message": "fix: 上报无副标题时用TMDB中文名加季集兜底"
+      },
+      {
+        "commit": "5ae95bc4ba40e0923e09efd781f67c7c73e0343c",
+        "author": "俊臣",
+        "date": "2026-12-09 11:55:23",
+        "message": "fix 🐛: 存储日志脱敏,避免明文输出 115 access_token/refresh_token"
+      },
+      {
+        "commit": "ba4dfb67446d8ec80a68652af1aa6a8692755c79",
+        "author": "liurongjie",
+        "date": "2026-12-08 19:05:27",
+        "message": "perf: Plex children大体STRM增强转异步，首屏返原始体后台补缓存"
+      },
+      {
+        "commit": "9508d2dbcc289533c9c57fe480a2260d9650b74a",
+        "author": "liurongjie",
+        "date": "2026-12-07 15:56:09",
+        "message": "perf: 关停Plex详情预取并抑制失效part重复回源与日志噪声"
+      },
+      {
+        "commit": "d32f9ffcb9a419cff29233f285d62c50c54bedac",
+        "author": "xylplm",
+        "date": "2026-12-07 13:38:38",
+        "message": "fix 🐛: 站点配置包导入超20MB被框架层MaxBytes拦成413空响应，提至70MB覆盖64MB上传上限"
+      },
+      {
+        "commit": "c8d49f2b8cff334eec999e7e8c4844d1d0387cb2",
+        "author": "liurongjie",
+        "date": "2026-12-07 11:10:24",
+        "message": "fix: 改名任务跳过上传原始路径刷新，修复Plex入库原名导致找不到文件"
+      },
+      {
+        "commit": "4a3c8b7f6c0de57003b51d1d23d6f0188c1ad4f7",
+        "author": "liurongjie",
+        "date": "2026-12-05 13:27:19",
+        "message": "fix 🐛: 光鸭与139直链按有效期设置链接缓存，修复过期直链导致STRM播放403，同步上游quark_open撤回content_hash当SHA1"
+      },
+      {
+        "commit": "cf7524403829bc1513bc44c4986ad6e3f2e3e992",
+        "author": "liurongjie",
+        "date": "2026-12-05 12:08:35",
+        "message": "feat ✨: WebDAV 驱动解析 oc:checksums 带出文件哈希，跨存储拷贝免下载秒传"
+      },
+      {
+        "commit": "15a4b44dad6eecf8eda82fc7aac9834c2c47c181",
+        "author": "liurongjie",
+        "date": "2026-12-05 10:35:13",
+        "message": "feat ✨: 云端存储失效通知与熔断，无可用115/123时云端优先订阅临时改用站点下载，恢复后自动还原"
+      },
+      {
+        "commit": "b6b74b891e53a5afa6d010201ce6c639da438a22",
+        "author": "liurongjie",
+        "date": "2026-12-02 16:02:44",
+        "message": "fix: Plex 刷新合并搜索路径与请求路径去重, 修复请求路径漏刷"
+      },
+      {
+        "commit": "6edfa95dd4cd4095691f8130d245e0fdf6b7fd78",
+        "author": "xylplm",
+        "date": "2026-12-02 14:04:13",
+        "message": "feat ✨: 云存储任务列表透出来源云端资源ID，支撑失败任务溯源举报"
+      },
+      {
+        "commit": "1688bc3900f2fe96be8823205c13f0c7eff6f9b4",
+        "author": "xiaojun5270",
+        "date": "2026-11-25 23:09:22",
+        "message": "fix(u2): 修复幼儿园签到 CSRF 提交、maxlogin.php 误判与表单解析"
+      },
+      {
+        "commit": "0cb17f9e6b859f49beac79d983e1d3ecae1275c6",
+        "author": "xylplm",
+        "date": "2026-11-25 13:34:41",
+        "message": "refactor 🔁: 站点配置开发环境变量更名MS_SITE_CONFIG_DEV_DIR, 厘清开发专属语义避免生产误设"
+      },
+      {
+        "commit": "50e4836f80ff478c8185d8ab2d5d9a5050d9bffd",
+        "author": "xylplm",
+        "date": "2026-11-25 13:30:15",
+        "message": "feat ✨: MS_SITE_CONFIG_DIR开发环境变量接管站点配置目录, 本地仓库直载且在线更新与手动上传自动禁用"
+      },
+      {
+        "commit": "cee05c9be724d9c8bc6b4207965eccc68d92c0f4",
+        "author": "xylplm",
+        "date": "2026-11-24 21:02:59",
+        "message": "feat ✨: 站点登录辅助loginAssist端点与login_assist继承合并, OCR端点限流与结果归一化, 补system.api缺失handler声明"
+      },
+      {
+        "commit": "83078827bfee127ace5783b0b0b271f7ccafc709",
+        "author": "GateCross",
+        "date": "2026-11-24 21:43:02",
+        "message": "fix: 优化系统异步更新流程、防重入锁与升级脚本落盘顺序"
+      },
+      {
+        "commit": "29fd7a92743257aa0e10346d33b4b7729434e652",
+        "author": "xylplm",
+        "date": "2026-11-24 16:16:21",
+        "message": "fix 🐛: 制作组识别多命中改按位置聚合, 修复剧名撞组名被拼接误报(如Dream@UBWEB)"
+      },
+      {
+        "commit": "34f53e147ddf2afe23481fa78e5ac401fdc771ee",
+        "author": "GateCross",
+        "date": "2026-11-24 15:28:56",
+        "message": "fix: cs_hash上报文案改为按主键直取优先，修复RSS兜底反查退化为文件名"
+      },
+      {
+        "commit": "4b58deca4b291230967aec96f018da6857d3e05a",
+        "author": "xylplm",
+        "date": "2026-11-24 14:12:07",
+        "message": "feat ✨: 仅云端订阅改为绝对语义并纳入等级权限, 失败不再退回站点自动重试云端"
+      },
+      {
+        "commit": "8aea6a572b0250a20af4348ff20d92aba67ecb42",
+        "author": "GateCross",
+        "date": "2026-11-24 11:54:05",
+        "message": "chore: 删除云存储与 ED2K HASH 上报插件"
+      },
+      {
+        "commit": "c17256ce3ddf37dd297505d9e01ef10c83ae0eae",
+        "author": "xylplm",
+        "date": "2026-11-24 10:24:22",
+        "message": "docs 📚: 云端识别词举报审核机制说明(表结构/状态机/预算键/点踩移除清单)"
+      },
+      {
+        "commit": "4f5104748c1ca7f65d62e78e24dca687927d1ded",
+        "author": "xiaojun5270",
+        "date": "2026-11-23 22:58:37",
+        "message": "fix(btsite): URL 参数占位符 {keyword} 为空时跳过追加，避免 strict API 返回 400"
+      }
+    ]
+  },
+  {
     "version": "3.0_202611240908",
     "items": [
       {
@@ -10007,23 +10222,6 @@
         "author": "GateCross",
         "date": "2026-01-30 20:56:28",
         "message": "feat: 硬链接清理功能"
-      }
-    ]
-  },
-  {
-    "version": "3.0_202601291647",
-    "items": [
-      {
-        "commit": "fdc63eaad6fe88196c7d4d8f5e392afd11bb8ef3",
-        "author": "Jolc",
-        "date": "2026-01-29 16:34:30",
-        "message": "fix: 云存储 display_order 字段问题"
-      },
-      {
-        "commit": "13fb3332deeecfe16f7cafb6be79269f6149c74b",
-        "author": "GateCross",
-        "date": "2026-01-28 23:21:19",
-        "message": "fix: 打印token报错具体信息"
       }
     ]
   }

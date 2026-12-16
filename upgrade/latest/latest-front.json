@@ -1,5 +1,142 @@
 [
   {
+    "version": "3.0_202612161452",
+    "items": [
+      {
+        "commit": "dadf9be36932fcfe0c8e44883d913b0ce31fbd69",
+        "author": "GateCross",
+        "date": "2026-12-16 14:42:12",
+        "message": "style: 将 RSS 卡片资源来源徽标与海报置于同一左侧列避免重叠"
+      },
+      {
+        "commit": "c8b6869ccc3fddc4f17bdd46e3b21e45f55b4477",
+        "author": "GateCross",
+        "date": "2026-12-16 14:22:40",
+        "message": "style: 将 RSS 卡片资源来源徽标移回左上角"
+      },
+      {
+        "commit": "f3d3fbb45172ed0b8f81fc82820a08e98c40a83a",
+        "author": "GateCross",
+        "date": "2026-12-16 12:29:35",
+        "message": "style: 调整 RSS 卡片资源来源徽标位置并移除重复样式与 backdrop-filter"
+      },
+      {
+        "commit": "461df5050311f337da534eec7db2b4ff8101a495",
+        "author": "GateCross",
+        "date": "2026-12-16 09:53:58",
+        "message": "fix: 优化云端资源页筛选栏对齐并固定桌面端表格列宽消除水平滚动条"
+      },
+      {
+        "commit": "329932abbc7e6f61a045e2a9e3adab63c9876c1f",
+        "author": "GateCross",
+        "date": "2026-12-16 09:15:34",
+        "message": "fix: 修复页面头部被宽筛选栏挤压成竖排的排版异常"
+      },
+      {
+        "commit": "4dc400c3d614ef0910df37f40da89fae06f79e15",
+        "author": "GateCross",
+        "date": "2026-12-15 22:40:32",
+        "message": "docs: 按中文注释规范整理内置浏览器组件注释"
+      },
+      {
+        "commit": "4d8b975b4d2a2bd744a1753343ce8feae239b579",
+        "author": "GateCross",
+        "date": "2026-12-15 22:08:41",
+        "message": "fix: 修复内置浏览器组件错误重复提示与开关状态同步"
+      },
+      {
+        "commit": "189b977a3a89ec138662a5dc8eedd11f1f030d01",
+        "author": "GateCross",
+        "date": "2026-12-15 17:33:08",
+        "message": "feat: 新增内置浏览器组件管理与过盾服务配置"
+      },
+      {
+        "commit": "b980e6ea29e06d5f48085819c310b4a391c493d6",
+        "author": "xylplm",
+        "date": "2026-12-15 16:41:44",
+        "message": "feat ✨: 描述补齐弹窗跨部署锁提示,他部署运行时禁启动"
+      },
+      {
+        "commit": "aa68bf97f1354471860b2b253675d764666505bc",
+        "author": "xylplm",
+        "date": "2026-12-15 15:27:48",
+        "message": "feat ✨: 运维云端资源页描述补齐弹窗与描述筛选,编辑弹窗支持一键生成描述"
+      },
+      {
+        "commit": "77a309cdef0d2a5de49884bccaa8ca1484ac398e",
+        "author": "victor990310g",
+        "date": "2026-12-06 04:03:30",
+        "message": "fix 🐛: 云存储 Strm 生成与转存规则卡标题无端截断，改为按内容取宽"
+      },
+      {
+        "commit": "8fe63f0dcae1ee47008979d875620d9edf478e53",
+        "author": "xylplm",
+        "date": "2026-12-02 14:04:38",
+        "message": "feat ✨: 任务卡支持失败云端资源快捷举报与查看资源，云端资源页支持csHashId深链"
+      },
+      {
+        "commit": "22aa107b3663c3f3ce7cdfbbc5a47aa784802d63",
+        "author": "xylplm",
+        "date": "2026-12-02 10:58:55",
+        "message": "deps 📦: 前端依赖升级至 Angular 22.3 及最新兼容版本"
+      },
+      {
+        "commit": "e1c016f6861c4558edd194b633f1f085f70c06e5",
+        "author": "GateCross",
+        "date": "2026-11-24 23:18:47",
+        "message": "fix: 修复首页 Hash 贡献榜境界条窄卡溢出与挤压"
+      },
+      {
+        "commit": "57dd5f6e0ecfb7fdae2d6a38396707f041f64a55",
+        "author": "GateCross",
+        "date": "2026-11-24 22:45:24",
+        "message": "fix: 优化云端资源探测规格为其他时回退展示分辨率"
+      },
+      {
+        "commit": "a8e22ac834a4469f2eef8ffe15b9b9e8f8b36d5a",
+        "author": "GateCross",
+        "date": "2026-11-24 22:30:23",
+        "message": "fix: 优化云端资源列表分辨率标签优先展示探测规格"
+      },
+      {
+        "commit": "99409f98f3a20c15a8111f3400db92ce1d67bb7d",
+        "author": "GateCross",
+        "date": "2026-11-24 21:43:17",
+        "message": "fix: 优化系统更新 SSE 阶段提示与重启重连恢复逻辑"
+      },
+      {
+        "commit": "366cd309bd9b962fb2c990b19b5e6b18ae5293e4",
+        "author": "xylplm",
+        "date": "2026-11-24 21:03:08",
+        "message": "feat ✨: 站点表单两步验证密钥实时预览与倒计时, 配错密钥当场可见"
+      },
+      {
+        "commit": "79a4abd501a4463565d4f60c7bae1bce05af2658",
+        "author": "xylplm",
+        "date": "2026-11-24 20:29:33",
+        "message": "fix 🐛: 修复贡献申报审核弹窗填完额度点确认没反应"
+      },
+      {
+        "commit": "31c72726ff639d6566b126b394b184906d9bdea5",
+        "author": "GateCross",
+        "date": "2026-11-24 16:14:37",
+        "message": "fix: 优化云端资源表格列宽与固定列遮挡并移除新发布标识"
+      },
+      {
+        "commit": "e42dfc00512800775404bef7dbd43fcc18bfaf16",
+        "author": "xylplm",
+        "date": "2026-11-24 14:12:21",
+        "message": "feat ✨: 订阅卡片显示资源来源徽标, 资源来源选项按等级权限显示, 运维支持按人授权业务权限"
+      },
+      {
+        "commit": "d22d449af9da36b5b9c739c43bf3d4e5bbccfb5f",
+        "author": "GateCross",
+        "date": "2026-11-24 11:54:17",
+        "message": "chore: 删除 HASH 上报插件图标"
+      }
+    ]
+  },
+  {
     "version": "3.0_202611240908",
     "items": [
       {
@@ -5453,17 +5590,6 @@
         "author": "GateCross",
         "date": "2026-01-30 20:58:06",
         "message": "feat: 无效硬链接清理按钮"
-      }
-    ]
-  },
-  {
-    "version": "3.0_202601291647",
-    "items": [
-      {
-        "commit": "0870b525e4df9fbc732b3f0994a130fa0c627342",
-        "author": "xylplm",
-        "date": "2026-01-29 16:46:42",
-        "message": "fix: 更新依赖包版本以修复潜在问题"
       }
     ]
   }
