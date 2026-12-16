@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612160916",
+    "items": [
+      {
+        "commit": "04bdb504174931b38863453a5519f6475b140ecf",
+        "author": "GateCross",
+        "date": "2026-12-16 09:15:37",
+        "message": "fix: 移除云存储列目录异常写入整理失败列表的逻辑"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612152241",
     "items": [
       {
@@ -173,17 +184,6 @@
         "author": "xylplm",
         "date": "2026-12-07 13:38:38",
         "message": "fix 🐛: 站点配置包导入超20MB被框架层MaxBytes拦成413空响应，提至70MB覆盖64MB上传上限"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612071111",
-    "items": [
-      {
-        "commit": "c8d49f2b8cff334eec999e7e8c4844d1d0387cb2",
-        "author": "liurongjie",
-        "date": "2026-12-07 11:10:24",
-        "message": "fix: 改名任务跳过上传原始路径刷新，修复Plex入库原名导致找不到文件"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612160916",
+    "items": [
+      {
+        "commit": "329932abbc7e6f61a045e2a9e3adab63c9876c1f",
+        "author": "GateCross",
+        "date": "2026-12-16 09:15:34",
+        "message": "fix: 修复页面头部被宽筛选栏挤压成竖排的排版异常"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612152241",
     "items": [
       {
@@ -119,23 +130,6 @@
         "author": "GateCross",
         "date": "2026-11-24 22:30:23",
         "message": "fix: 优化云端资源列表分辨率标签优先展示探测规格"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611242220",
-    "items": [
-      {
-        "commit": "99409f98f3a20c15a8111f3400db92ce1d67bb7d",
-        "author": "GateCross",
-        "date": "2026-11-24 21:43:17",
-        "message": "fix: 优化系统更新 SSE 阶段提示与重启重连恢复逻辑"
-      },
-      {
-        "commit": "79a4abd501a4463565d4f60c7bae1bce05af2658",
-        "author": "xylplm",
-        "date": "2026-11-24 20:29:33",
-        "message": "fix 🐛: 修复贡献申报审核弹窗填完额度点确认没反应"
       }
     ]
   }
