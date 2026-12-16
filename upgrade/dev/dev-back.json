@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161932",
+    "items": [
+      {
+        "commit": "f11ef034d8499da2d7b5f6c316451f478e5bab6b",
+        "author": "GateCross",
+        "date": "2026-12-16 19:23:48",
+        "message": "chore: 将境界通知中心定时领取间隔调整为 3 小时"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161230",
     "items": [
       {
@@ -173,17 +184,6 @@
         "author": "liurongjie",
         "date": "2026-12-08 19:05:27",
         "message": "perf: Plex children大体STRM增强转异步，首屏返原始体后台补缓存"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612071602",
-    "items": [
-      {
-        "commit": "9508d2dbcc289533c9c57fe480a2260d9650b74a",
-        "author": "liurongjie",
-        "date": "2026-12-07 15:56:09",
-        "message": "perf: 关停Plex详情预取并抑制失效part重复回源与日志噪声"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161932",
+    "items": [
+      {
+        "commit": "3d228716eb5428080a82dc0660de545eec367d76",
+        "author": "xylplm",
+        "date": "2026-11-06 11:04:04",
+        "message": "fix 🐛: 更新服务工作者配置，将 /message 路径更改为 /mcp"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161442",
     "items": [
       {
@@ -107,17 +118,6 @@
         "author": "xylplm",
         "date": "2026-12-15 15:27:48",
         "message": "feat ✨: 运维云端资源页描述补齐弹窗与描述筛选,编辑弹窗支持一键生成描述"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612071111",
-    "items": [
-      {
-        "commit": "77a309cdef0d2a5de49884bccaa8ca1484ac398e",
-        "author": "victor990310g",
-        "date": "2026-12-06 04:03:30",
-        "message": "fix 🐛: 云存储 Strm 生成与转存规则卡标题无端截断，改为按内容取宽"
       }
     ]
   }
