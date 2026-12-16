@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612161230",
+    "items": [
+      {
+        "commit": "f3d3fbb45172ed0b8f81fc82820a08e98c40a83a",
+        "author": "GateCross",
+        "date": "2026-12-16 12:29:35",
+        "message": "style: 调整 RSS 卡片资源来源徽标位置并移除重复样式与 backdrop-filter"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161019",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "GateCross",
         "date": "2026-11-24 23:18:47",
         "message": "fix: 修复首页 Hash 贡献榜境界条窄卡溢出与挤压"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202611242246",
-    "items": [
-      {
-        "commit": "57dd5f6e0ecfb7fdae2d6a38396707f041f64a55",
-        "author": "GateCross",
-        "date": "2026-11-24 22:45:24",
-        "message": "fix: 优化云端资源探测规格为其他时回退展示分辨率"
       }
     ]
   }
