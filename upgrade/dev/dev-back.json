@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612171520",
+    "items": [
+      {
+        "commit": "6011f84b6e1b3f2c1bcaf73b5f1ad17a8c8d4422",
+        "author": "xylplm",
+        "date": "2026-12-17 15:13:48",
+        "message": "fix 🐛: 修复云端描述补齐任务防重入判断写反"
+      },
+      {
+        "commit": "353e4be13a66f74a69427d5618280e2a1d04a83b",
+        "author": "xylplm",
+        "date": "2026-12-17 15:13:48",
+        "message": "feat ✨: 系统升级支持下载进度断点续传与取消，新增升级状态查询接口"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612171156",
     "items": [
       {
@@ -179,17 +196,6 @@
         "author": "xylplm",
         "date": "2026-12-15 15:27:34",
         "message": "feat ✨: 云资源中文描述生成器与批量补齐任务,上报兜底升级,单个补齐预览端点"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612141520",
-    "items": [
-      {
-        "commit": "9fb9a76f43e2567891ff7e92d7581b6bd080de41",
-        "author": "liurongjie",
-        "date": "2026-12-14 15:18:25",
-        "message": "fix: 上报无副标题时用TMDB中文名加季集兜底"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612171520",
+    "items": [
+      {
+        "commit": "f916ad38d52dd7f8d335017ff95c1fb9acdec894",
+        "author": "xylplm",
+        "date": "2026-12-17 15:14:30",
+        "message": "feat ✨: 系统升级专用进度弹窗，四步时间线环形进度与失败重试"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612171156",
     "items": [
       {
@@ -425,23 +436,6 @@
         "author": "GateCross",
         "date": "2026-12-16 09:15:34",
         "message": "fix: 修复页面头部被宽筛选栏挤压成竖排的排版异常"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612152241",
-    "items": [
-      {
-        "commit": "4dc400c3d614ef0910df37f40da89fae06f79e15",
-        "author": "GateCross",
-        "date": "2026-12-15 22:40:32",
-        "message": "docs: 按中文注释规范整理内置浏览器组件注释"
-      },
-      {
-        "commit": "b980e6ea29e06d5f48085819c310b4a391c493d6",
-        "author": "xylplm",
-        "date": "2026-12-15 16:41:44",
-        "message": "feat ✨: 描述补齐弹窗跨部署锁提示,他部署运行时禁启动"
       }
     ]
   }
