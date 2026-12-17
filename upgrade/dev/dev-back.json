@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612170944",
+    "items": [
+      {
+        "commit": "4926c4fb7c60b667e49cac00965e5580980888ee",
+        "author": "xylplm",
+        "date": "2026-12-17 09:42:10",
+        "message": "chore 🔧: 更新服务证书和版本信息"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612161932",
     "items": [
       {
@@ -173,17 +184,6 @@
         "author": "俊臣",
         "date": "2026-12-09 11:55:23",
         "message": "fix 🐛: 存储日志脱敏,避免明文输出 115 access_token/refresh_token"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612081905",
-    "items": [
-      {
-        "commit": "ba4dfb67446d8ec80a68652af1aa6a8692755c79",
-        "author": "liurongjie",
-        "date": "2026-12-08 19:05:27",
-        "message": "perf: Plex children大体STRM增强转异步，首屏返原始体后台补缓存"
       }
     ]
   }
