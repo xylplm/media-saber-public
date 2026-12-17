@@ -1,5 +1,28 @@
 [
   {
+    "version": "DEV_202612171156",
+    "items": [
+      {
+        "commit": "44ec59cf151d3739d96e1cc7638be1b4aa312ac7",
+        "author": "xylplm",
+        "date": "2026-12-17 11:54:09",
+        "message": "feat ✨: 云下载确认弹窗展示境界与材料额度余量,超限禁提交并给出准确指引,失败原因汇总展示"
+      },
+      {
+        "commit": "102d4cbcdf3de043f85ea62f63eb34f64100084d",
+        "author": "xylplm",
+        "date": "2026-12-17 11:04:38",
+        "message": "feat ✨: 运维证书版本管理页，卡片列表、禁用启用、删除二次确认、升级发版提醒"
+      },
+      {
+        "commit": "02527e531193335010d73475013f590e461bbfb9",
+        "author": "xylplm",
+        "date": "2026-12-17 10:21:16",
+        "message": "fix 🐛: 设置强制升级门槛确认框不再弹出两次"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612171012",
     "items": [
       {
@@ -419,23 +442,6 @@
         "author": "xylplm",
         "date": "2026-12-15 16:41:44",
         "message": "feat ✨: 描述补齐弹窗跨部署锁提示,他部署运行时禁启动"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612152214",
-    "items": [
-      {
-        "commit": "4d8b975b4d2a2bd744a1753343ce8feae239b579",
-        "author": "GateCross",
-        "date": "2026-12-15 22:08:41",
-        "message": "fix: 修复内置浏览器组件错误重复提示与开关状态同步"
-      },
-      {
-        "commit": "189b977a3a89ec138662a5dc8eedd11f1f030d01",
-        "author": "GateCross",
-        "date": "2026-12-15 17:33:08",
-        "message": "feat: 新增内置浏览器组件管理与过盾服务配置"
       }
     ]
   }

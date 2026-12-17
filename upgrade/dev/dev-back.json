@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612171156",
+    "items": [
+      {
+        "commit": "c903e9995275c90da72049a2bbdd35c425044372",
+        "author": "xylplm",
+        "date": "2026-12-17 11:53:59",
+        "message": "feat ✨: 云资源使用结果透传材料额度超限标记,前端可结构化识别限额原因"
+      },
+      {
+        "commit": "7eb792dfe36bb55ac5afed3b317852fd56b005e0",
+        "author": "xylplm",
+        "date": "2026-12-17 11:04:33",
+        "message": "feat ✨: 运维证书版本管理代理，列表、禁用、启用、删除，附内置证书版本"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612170944",
     "items": [
       {
@@ -173,17 +190,6 @@
         "author": "liurongjie",
         "date": "2026-12-14 15:18:25",
         "message": "fix: 上报无副标题时用TMDB中文名加季集兜底"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612091208",
-    "items": [
-      {
-        "commit": "5ae95bc4ba40e0923e09efd781f67c7c73e0343c",
-        "author": "俊臣",
-        "date": "2026-12-09 11:55:23",
-        "message": "fix 🐛: 存储日志脱敏,避免明文输出 115 access_token/refresh_token"
       }
     ]
   }
