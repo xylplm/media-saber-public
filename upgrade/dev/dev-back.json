@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612191249",
+    "items": [
+      {
+        "commit": "9b2e295d210d00d665ada78fbf9ff0f853cbc994",
+        "author": "GateCross",
+        "date": "2026-12-19 12:47:59",
+        "message": "fix: 优化 Turnstile 超时诊断、提示文案与临时目录清理"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612171550",
     "items": [
       {
@@ -185,17 +196,6 @@
         "author": "GateCross",
         "date": "2026-12-15 17:33:07",
         "message": "feat: 新增内置浏览器按需下载与嵌入式过盾支持"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612151653",
-    "items": [
-      {
-        "commit": "a99c69a43b8e0170fc0629287d78daf49903372d",
-        "author": "xylplm",
-        "date": "2026-12-15 16:41:38",
-        "message": "feat ✨: 描述补齐任务接入跨部署锁,启动抢锁循环续期状态透持有者"
       }
     ]
   }
