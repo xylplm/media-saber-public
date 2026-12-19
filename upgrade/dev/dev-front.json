@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612200020",
+    "items": [
+      {
+        "commit": "269e8234c5913f2b90f60a39be96d5374e17c7d5",
+        "author": "liurongjie",
+        "date": "2026-12-20 00:19:39",
+        "message": "feat ✨: 站点列表新增过盾增强快捷开关"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612171520",
     "items": [
       {
@@ -425,17 +436,6 @@
         "author": "GateCross",
         "date": "2026-12-16 09:53:58",
         "message": "fix: 优化云端资源页筛选栏对齐并固定桌面端表格列宽消除水平滚动条"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612160916",
-    "items": [
-      {
-        "commit": "329932abbc7e6f61a045e2a9e3adab63c9876c1f",
-        "author": "GateCross",
-        "date": "2026-12-16 09:15:34",
-        "message": "fix: 修复页面头部被宽筛选栏挤压成竖排的排版异常"
       }
     ]
   }
