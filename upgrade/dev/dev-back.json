@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612221645",
+    "items": [
+      {
+        "commit": "5fbcc59e7f0c3c71e7a836a773487a453ff20110",
+        "author": "liurongjie",
+        "date": "2026-12-22 16:45:24",
+        "message": "feat: Emby/Jellyfin 补齐 strm 媒体流信息"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612200020",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "GateCross",
         "date": "2026-12-16 12:27:03",
         "message": "fix: 修复云端资源按需取料未规范化 ed2k 文件名空格的问题"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612160916",
-    "items": [
-      {
-        "commit": "04bdb504174931b38863453a5519f6475b140ecf",
-        "author": "GateCross",
-        "date": "2026-12-16 09:15:37",
-        "message": "fix: 移除云存储列目录异常写入整理失败列表的逻辑"
       }
     ]
   }
