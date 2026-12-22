@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612221810",
+    "items": [
+      {
+        "commit": "105b47cdd30fda43966e8439e237cf425e3ba583",
+        "author": "liurongjie",
+        "date": "2026-12-22 18:10:29",
+        "message": "fix: strm302 触发客户端补直链 path 参数映射"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612221758",
     "items": [
       {
@@ -107,23 +118,6 @@
         "author": "xylplm",
         "date": "2026-12-17 15:13:48",
         "message": "feat ✨: 系统升级支持下载进度断点续传与取消，新增升级状态查询接口"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612171156",
-    "items": [
-      {
-        "commit": "c903e9995275c90da72049a2bbdd35c425044372",
-        "author": "xylplm",
-        "date": "2026-12-17 11:53:59",
-        "message": "feat ✨: 云资源使用结果透传材料额度超限标记,前端可结构化识别限额原因"
-      },
-      {
-        "commit": "7eb792dfe36bb55ac5afed3b317852fd56b005e0",
-        "author": "xylplm",
-        "date": "2026-12-17 11:04:33",
-        "message": "feat ✨: 运维证书版本管理代理，列表、禁用、启用、删除，附内置证书版本"
       }
     ]
   }
