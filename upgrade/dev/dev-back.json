@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612221720",
+    "items": [
+      {
+        "commit": "4a85bc626191dff249546f4c62b0d9257c59f4de",
+        "author": "liurongjie",
+        "date": "2026-12-22 17:19:30",
+        "message": "feat: strm302 通知显示触发客户端 IP"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612221645",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "GateCross",
         "date": "2026-12-16 19:23:48",
         "message": "chore: 将境界通知中心定时领取间隔调整为 3 小时"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161230",
-    "items": [
-      {
-        "commit": "0cd044d36a33d39e3ea0708633653df43fb9fb3e",
-        "author": "GateCross",
-        "date": "2026-12-16 12:27:03",
-        "message": "fix: 修复云端资源按需取料未规范化 ed2k 文件名空格的问题"
       }
     ]
   }
