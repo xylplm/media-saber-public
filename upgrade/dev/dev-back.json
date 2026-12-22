@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612221758",
+    "items": [
+      {
+        "commit": "ab7b68b5db7f3974b3ce54cfa8e3380bd052fc4e",
+        "author": "liurongjie",
+        "date": "2026-12-22 17:57:08",
+        "message": "fix: strm302 触发客户端按响应媒体路径关联"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612221737",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "xylplm",
         "date": "2026-12-17 11:04:33",
         "message": "feat ✨: 运维证书版本管理代理，列表、禁用、启用、删除，附内置证书版本"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612170944",
-    "items": [
-      {
-        "commit": "4926c4fb7c60b667e49cac00965e5580980888ee",
-        "author": "xylplm",
-        "date": "2026-12-17 09:42:10",
-        "message": "chore 🔧: 更新服务证书和版本信息"
       }
     ]
   }
