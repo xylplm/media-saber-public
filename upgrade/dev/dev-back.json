@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612221737",
+    "items": [
+      {
+        "commit": "4b2dcd56baf462b8426dfcf7a56812879f0068f9",
+        "author": "liurongjie",
+        "date": "2026-12-22 17:36:49",
+        "message": "fix: strm302 触发客户端按 path 直查修复"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612221720",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "xylplm",
         "date": "2026-12-17 09:42:10",
         "message": "chore 🔧: 更新服务证书和版本信息"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161932",
-    "items": [
-      {
-        "commit": "f11ef034d8499da2d7b5f6c316451f478e5bab6b",
-        "author": "GateCross",
-        "date": "2026-12-16 19:23:48",
-        "message": "chore: 将境界通知中心定时领取间隔调整为 3 小时"
       }
     ]
   }
