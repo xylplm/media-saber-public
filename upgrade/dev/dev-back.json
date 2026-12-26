@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612262240",
+    "items": [
+      {
+        "commit": "1e2b6a8ef7e1321702e59985908e852fa1f0e0e2",
+        "author": "liurongjie",
+        "date": "2026-12-26 22:39:22",
+        "message": "Revert \"fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）\""
+      }
+    ]
+  },
+  {
     "version": "DEV_202612262151",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-19 15:15:29",
         "message": "fix: 搜索排序权重归一化容错, 0B体积/未知站点/发布时间缺失不再异常霸榜"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612191249",
-    "items": [
-      {
-        "commit": "9b2e295d210d00d665ada78fbf9ff0f853cbc994",
-        "author": "GateCross",
-        "date": "2026-12-19 12:47:59",
-        "message": "fix: 优化 Turnstile 超时诊断、提示文案与临时目录清理"
       }
     ]
   }
