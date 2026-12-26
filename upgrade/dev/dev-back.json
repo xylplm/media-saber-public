@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612261625",
+    "items": [
+      {
+        "commit": "24d907b4167c4bf37abdbd1ba8104d10a3bbda87",
+        "author": "liurongjie",
+        "date": "2026-12-26 16:21:52",
+        "message": "feat: 云存储目录分享（访客接口、分享挂载驱动、导入、hash 透传、只读拦截）"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612221810",
     "items": [
       {
@@ -101,23 +112,6 @@
         "author": "xylplm",
         "date": "2026-12-17 15:47:00",
         "message": "fix 🐛: 强制更新检查周期改为每30分钟一次"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612171520",
-    "items": [
-      {
-        "commit": "6011f84b6e1b3f2c1bcaf73b5f1ad17a8c8d4422",
-        "author": "xylplm",
-        "date": "2026-12-17 15:13:48",
-        "message": "fix 🐛: 修复云端描述补齐任务防重入判断写反"
-      },
-      {
-        "commit": "353e4be13a66f74a69427d5618280e2a1d04a83b",
-        "author": "xylplm",
-        "date": "2026-12-17 15:13:48",
-        "message": "feat ✨: 系统升级支持下载进度断点续传与取消，新增升级状态查询接口"
       }
     ]
   }

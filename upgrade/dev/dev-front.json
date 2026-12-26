@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612261625",
+    "items": [
+      {
+        "commit": "cf39735f84013f701832362909b0bb9e35f397a6",
+        "author": "liurongjie",
+        "date": "2026-12-26 16:21:54",
+        "message": "feat ✨: 云存储目录分享（管理页、链接与导入弹窗、免登录落地页、hash 透传类型）"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612261218",
     "items": [
       {
@@ -431,17 +442,6 @@
         "author": "GateCross",
         "date": "2026-12-16 14:22:40",
         "message": "style: 将 RSS 卡片资源来源徽标移回左上角"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161230",
-    "items": [
-      {
-        "commit": "f3d3fbb45172ed0b8f81fc82820a08e98c40a83a",
-        "author": "GateCross",
-        "date": "2026-12-16 12:29:35",
-        "message": "style: 调整 RSS 卡片资源来源徽标位置并移除重复样式与 backdrop-filter"
       }
     ]
   }
