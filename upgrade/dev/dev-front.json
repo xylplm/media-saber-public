@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612261218",
+    "items": [
+      {
+        "commit": "de9e0fcf6cd6f77c215a1e64cf762f43cba41984",
+        "author": "xylplm",
+        "date": "2026-12-26 12:18:07",
+        "message": "fix 🐛: RSS添加云端未就绪提示的去设置按钮移入告警框内,两处提示共用按钮模板"
+      },
+      {
+        "commit": "890f9910f0189faa82b1f99ae6b842dd92862cf3",
+        "author": "xylplm",
+        "date": "2026-12-26 12:15:46",
+        "message": "fix 🐛: RSS添加云端就绪跳转路径修正为/main/cloudStorage/storage"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612200020",
     "items": [
       {
@@ -425,17 +442,6 @@
         "author": "GateCross",
         "date": "2026-12-16 12:29:35",
         "message": "style: 调整 RSS 卡片资源来源徽标位置并移除重复样式与 backdrop-filter"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161019",
-    "items": [
-      {
-        "commit": "461df5050311f337da534eec7db2b4ff8101a495",
-        "author": "GateCross",
-        "date": "2026-12-16 09:53:58",
-        "message": "fix: 优化云端资源页筛选栏对齐并固定桌面端表格列宽消除水平滚动条"
       }
     ]
   }
