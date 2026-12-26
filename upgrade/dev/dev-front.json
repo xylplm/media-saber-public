@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612261747",
+    "items": [
+      {
+        "commit": "751ab7390aa5a2c244f5bf768a17271945067240",
+        "author": "liurongjie",
+        "date": "2026-12-26 17:46:09",
+        "message": "feat ✨: 新建分享默认随机口令与7天有效期，修复导入解析按钮与落地页展示"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612261625",
     "items": [
       {
@@ -431,17 +442,6 @@
         "author": "GateCross",
         "date": "2026-12-16 14:42:12",
         "message": "style: 将 RSS 卡片资源来源徽标与海报置于同一左侧列避免重叠"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161423",
-    "items": [
-      {
-        "commit": "c8b6869ccc3fddc4f17bdd46e3b21e45f55b4477",
-        "author": "GateCross",
-        "date": "2026-12-16 14:22:40",
-        "message": "style: 将 RSS 卡片资源来源徽标移回左上角"
       }
     ]
   }
