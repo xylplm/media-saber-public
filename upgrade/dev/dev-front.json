@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612262209",
+    "items": [
+      {
+        "commit": "37ad058d60d950bc096fe75772a034cdfa60d07c",
+        "author": "liurongjie",
+        "date": "2026-12-26 22:09:12",
+        "message": "fix 🐛: 分享只读挂载隐藏上传后删除源文件开关，驱动名改为 MediaSaber 分享"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612262151",
     "items": [
       {
@@ -428,17 +439,6 @@
       },
       {
         "commit": "8f9dfbf48d3a10ec3f459210e6a0f68c7013afab",
-        "author": "xylplm",
-        "date": "2026-11-06 11:04:04",
-        "message": "fix 🐛: 更新服务工作者配置，将 /message 路径更改为 /mcp"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161932",
-    "items": [
-      {
-        "commit": "3d228716eb5428080a82dc0660de545eec367d76",
         "author": "xylplm",
         "date": "2026-11-06 11:04:04",
         "message": "fix 🐛: 更新服务工作者配置，将 /message 路径更改为 /mcp"
