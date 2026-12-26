@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612262151",
+    "items": [
+      {
+        "commit": "bbabbc40e993d9a0632dd2f7258cb5e718f81518",
+        "author": "liurongjie",
+        "date": "2026-12-26 21:50:37",
+        "message": "feat ✨: 目录分享页移动端卡片列表与单行操作栏，隐藏重复页头"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612261747",
     "items": [
       {
@@ -431,17 +442,6 @@
         "author": "xylplm",
         "date": "2026-11-06 11:04:04",
         "message": "fix 🐛: 更新服务工作者配置，将 /message 路径更改为 /mcp"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612161442",
-    "items": [
-      {
-        "commit": "dadf9be36932fcfe0c8e44883d913b0ce31fbd69",
-        "author": "GateCross",
-        "date": "2026-12-16 14:42:12",
-        "message": "style: 将 RSS 卡片资源来源徽标与海报置于同一左侧列避免重叠"
       }
     ]
   }

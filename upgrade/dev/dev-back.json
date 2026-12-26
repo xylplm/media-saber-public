@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612262151",
+    "items": [
+      {
+        "commit": "9982b379db26bb1b7ae0a8eef5e8594c46518db7",
+        "author": "liurongjie",
+        "date": "2026-12-26 21:50:37",
+        "message": "fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612261625",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "GateCross",
         "date": "2026-12-19 12:47:59",
         "message": "fix: 优化 Turnstile 超时诊断、提示文案与临时目录清理"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612171550",
-    "items": [
-      {
-        "commit": "86387528e4d41206e69807dfeef9dba885a1adc9",
-        "author": "xylplm",
-        "date": "2026-12-17 15:47:00",
-        "message": "fix 🐛: 强制更新检查周期改为每30分钟一次"
       }
     ]
   }
