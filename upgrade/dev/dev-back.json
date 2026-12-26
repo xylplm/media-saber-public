@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612262326",
+    "items": [
+      {
+        "commit": "12dc9733935e0b8552e316a901786a9ea0a65a63",
+        "author": "liurongjie",
+        "date": "2026-12-26 23:25:50",
+        "message": "fix: 分享访问统计拆为文件读取与访问会话双口径"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612262240",
     "items": [
       {
@@ -95,23 +106,6 @@
         "author": "liurongjie",
         "date": "2026-12-20 00:19:35",
         "message": "feat: 站点开关新增过盾增强类型"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612192050",
-    "items": [
-      {
-        "commit": "586ed80a236b0c1de68f652c40248fc1773959ec",
-        "author": "liurongjie",
-        "date": "2026-12-19 15:42:26",
-        "message": "fix: 升级依赖修复安全漏洞, rclone/otel/grpc/excelize/x/net等, 已调用漏洞清零"
-      },
-      {
-        "commit": "d3bb5be6ce370fd1551b97ca035c3fad275efba7",
-        "author": "liurongjie",
-        "date": "2026-12-19 15:15:29",
-        "message": "fix: 搜索排序权重归一化容错, 0B体积/未知站点/发布时间缺失不再异常霸榜"
       }
     ]
   }
