@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612270938",
+    "items": [
+      {
+        "commit": "9e71054cb20380b68b856363e8cd1c6a4916c692",
+        "author": "liurongjie",
+        "date": "2026-12-27 01:00:28",
+        "message": "feat: 分享二阶段增强与 MS 分享自动转存, 链接统一 /mss/, allow_strm 开关与 STRM 拦截, 禁二次分享, 总/每日访问上限与配额重置"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612262326",
     "items": [
       {
@@ -95,17 +106,6 @@
         "author": "liurongjie",
         "date": "2026-12-22 16:45:24",
         "message": "feat: Emby/Jellyfin 补齐 strm 媒体流信息"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612200020",
-    "items": [
-      {
-        "commit": "f30c3624e5be00731230f9b919852344a871a750",
-        "author": "liurongjie",
-        "date": "2026-12-20 00:19:35",
-        "message": "feat: 站点开关新增过盾增强类型"
       }
     ]
   }
