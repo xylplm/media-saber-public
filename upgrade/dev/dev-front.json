@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612271603",
+    "items": [
+      {
+        "commit": "39d48f036edfdf601284daddccfa4873f0ebb1db",
+        "author": "liurongjie",
+        "date": "2026-12-27 16:02:52",
+        "message": "fix ✨: 分享有效期日期框后缀横排并同行显示 STRM 开关"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612271543",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "xylplm",
         "date": "2026-12-26 12:15:46",
         "message": "fix 🐛: RSS添加云端就绪跳转路径修正为/main/cloudStorage/storage"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612200020",
-    "items": [
-      {
-        "commit": "269e8234c5913f2b90f60a39be96d5374e17c7d5",
-        "author": "liurongjie",
-        "date": "2026-12-20 00:19:39",
-        "message": "feat ✨: 站点列表新增过盾增强快捷开关"
       }
     ]
   }
