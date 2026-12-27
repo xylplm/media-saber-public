@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272056",
+    "items": [
+      {
+        "commit": "2b0e15a61b17ff27dc79d0ad47db1cb89b6b04d8",
+        "author": "liurongjie",
+        "date": "2026-12-27 20:55:38",
+        "message": "fix: 自分享启动 502 后驱动首次访问自愈"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272042",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-22 18:10:29",
         "message": "fix: strm302 触发客户端补直链 path 参数映射"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612221758",
-    "items": [
-      {
-        "commit": "ab7b68b5db7f3974b3ce54cfa8e3380bd052fc4e",
-        "author": "liurongjie",
-        "date": "2026-12-22 17:57:08",
-        "message": "fix: strm302 触发客户端按响应媒体路径关联"
       }
     ]
   }
