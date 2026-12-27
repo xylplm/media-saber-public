@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272239",
+    "items": [
+      {
+        "commit": "ec007bf2ff1d26e21f4f41653c51077003cb612e",
+        "author": "liurongjie",
+        "date": "2026-12-27 22:39:01",
+        "message": "fix: allow_strm 同步失败退避，自愈校验并发去重"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272141",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 22:39:22",
         "message": "Revert \"fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）\""
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262151",
-    "items": [
-      {
-        "commit": "9982b379db26bb1b7ae0a8eef5e8594c46518db7",
-        "author": "liurongjie",
-        "date": "2026-12-26 21:50:37",
-        "message": "fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）"
       }
     ]
   }
