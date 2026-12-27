@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272121",
+    "items": [
+      {
+        "commit": "a0bfb107291e44b78f040dd54ad996a85927dae0",
+        "author": "liurongjie",
+        "date": "2026-12-27 21:20:41",
+        "message": "fix: 分享驱动同步与自愈增加失败原因日志"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272056",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 16:21:52",
         "message": "feat: 云存储目录分享（访客接口、分享挂载驱动、导入、hash 透传、只读拦截）"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612221810",
-    "items": [
-      {
-        "commit": "105b47cdd30fda43966e8439e237cf425e3ba583",
-        "author": "liurongjie",
-        "date": "2026-12-22 18:10:29",
-        "message": "fix: strm302 触发客户端补直链 path 参数映射"
       }
     ]
   }
