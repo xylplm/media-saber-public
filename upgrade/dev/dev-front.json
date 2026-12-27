@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612271020",
+    "items": [
+      {
+        "commit": "51eb1384d32cb1228484f949fd8c55a817af8b89",
+        "author": "liurongjie",
+        "date": "2026-12-27 10:19:59",
+        "message": "docs: 补充云存储目录分享第五轮复审与修复记录"
+      },
+      {
+        "commit": "4398abbf2e89a6c143961906f92a3c4658c90a86",
+        "author": "liurongjie",
+        "date": "2026-12-27 10:03:30",
+        "message": "feat ✨: 分享有效期改为可选日期选择器，不选则永久有效"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612270938",
     "items": [
       {
@@ -107,29 +124,6 @@
         "author": "xylplm",
         "date": "2026-12-17 15:14:30",
         "message": "feat ✨: 系统升级专用进度弹窗，四步时间线环形进度与失败重试"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612171156",
-    "items": [
-      {
-        "commit": "44ec59cf151d3739d96e1cc7638be1b4aa312ac7",
-        "author": "xylplm",
-        "date": "2026-12-17 11:54:09",
-        "message": "feat ✨: 云下载确认弹窗展示境界与材料额度余量,超限禁提交并给出准确指引,失败原因汇总展示"
-      },
-      {
-        "commit": "102d4cbcdf3de043f85ea62f63eb34f64100084d",
-        "author": "xylplm",
-        "date": "2026-12-17 11:04:38",
-        "message": "feat ✨: 运维证书版本管理页，卡片列表、禁用启用、删除二次确认、升级发版提醒"
-      },
-      {
-        "commit": "02527e531193335010d73475013f590e461bbfb9",
-        "author": "xylplm",
-        "date": "2026-12-17 10:21:16",
-        "message": "fix 🐛: 设置强制升级门槛确认框不再弹出两次"
       }
     ]
   }

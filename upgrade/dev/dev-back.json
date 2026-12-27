@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612271020",
+    "items": [
+      {
+        "commit": "6bae03424edfbea994f161cdfa7daccf59f56580",
+        "author": "liurongjie",
+        "date": "2026-12-27 10:19:56",
+        "message": "fix: MS 分享消息链接单次探测, 重置链接与跨日配额响应修正, 严格小写匹配与 STRM 全文件校验"
+      },
+      {
+        "commit": "1d8d21df1fc54a313d8e9b4b59f90c85b750db97",
+        "author": "liurongjie",
+        "date": "2026-12-27 10:03:33",
+        "message": "fix: 修复 MS 分享消息链接误用 115 归一化导致自动转存失效"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612270938",
     "items": [
       {
@@ -95,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-22 17:19:30",
         "message": "feat: strm302 通知显示触发客户端 IP"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612221645",
-    "items": [
-      {
-        "commit": "5fbcc59e7f0c3c71e7a836a773487a453ff20110",
-        "author": "liurongjie",
-        "date": "2026-12-22 16:45:24",
-        "message": "feat: Emby/Jellyfin 补齐 strm 媒体流信息"
       }
     ]
   }
