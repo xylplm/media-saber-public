@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612271821",
+    "items": [
+      {
+        "commit": "74f8824e51d22e7334a23ab1dd49f915bacb0fd1",
+        "author": "liurongjie",
+        "date": "2026-12-27 18:20:10",
+        "message": "fix ✨: 存储管理筛选区样式优化，卡片区分转存临时挂载"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612271603",
     "items": [
       {
@@ -107,23 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 16:21:54",
         "message": "feat ✨: 云存储目录分享（管理页、链接与导入弹窗、免登录落地页、hash 透传类型）"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612261218",
-    "items": [
-      {
-        "commit": "de9e0fcf6cd6f77c215a1e64cf762f43cba41984",
-        "author": "xylplm",
-        "date": "2026-12-26 12:18:07",
-        "message": "fix 🐛: RSS添加云端未就绪提示的去设置按钮移入告警框内,两处提示共用按钮模板"
-      },
-      {
-        "commit": "890f9910f0189faa82b1f99ae6b842dd92862cf3",
-        "author": "xylplm",
-        "date": "2026-12-26 12:15:46",
-        "message": "fix 🐛: RSS添加云端就绪跳转路径修正为/main/cloudStorage/storage"
       }
     ]
   }
