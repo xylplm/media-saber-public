@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272042",
+    "items": [
+      {
+        "commit": "2babf8f22de72b13b9dd01f5a527b05959a2bb92",
+        "author": "liurongjie",
+        "date": "2026-12-27 20:40:39",
+        "message": "fix: 分享挂载 allow_strm 短 TTL 同步，分享方改开关后无需重载挂载"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612271821",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-22 17:57:08",
         "message": "fix: strm302 触发客户端按响应媒体路径关联"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612221737",
-    "items": [
-      {
-        "commit": "4b2dcd56baf462b8426dfcf7a56812879f0068f9",
-        "author": "liurongjie",
-        "date": "2026-12-22 17:36:49",
-        "message": "fix: strm302 触发客户端按 path 直查修复"
       }
     ]
   }
