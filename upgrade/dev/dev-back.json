@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272141",
+    "items": [
+      {
+        "commit": "38e4bad3c0a15158906fb83a196c36542d7dfedf",
+        "author": "liurongjie",
+        "date": "2026-12-27 21:41:00",
+        "message": "fix: 拆分 allow_strm 同步与驱动初始化，避免慢源阻塞开关同步"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272121",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 21:50:37",
         "message": "fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612261625",
-    "items": [
-      {
-        "commit": "24d907b4167c4bf37abdbd1ba8104d10a3bbda87",
-        "author": "liurongjie",
-        "date": "2026-12-26 16:21:52",
-        "message": "feat: 云存储目录分享（访客接口、分享挂载驱动、导入、hash 透传、只读拦截）"
       }
     ]
   }
