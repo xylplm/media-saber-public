@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612271543",
+    "items": [
+      {
+        "commit": "bba03597f534a17467067d38b17ee6ca64ebf4c4",
+        "author": "liurongjie",
+        "date": "2026-12-27 15:43:13",
+        "message": "fix ✨: 分享只读挂载标签统一显示只读"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612271020",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-20 00:19:39",
         "message": "feat ✨: 站点列表新增过盾增强快捷开关"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612171520",
-    "items": [
-      {
-        "commit": "f916ad38d52dd7f8d335017ff95c1fb9acdec894",
-        "author": "xylplm",
-        "date": "2026-12-17 15:14:30",
-        "message": "feat ✨: 系统升级专用进度弹窗，四步时间线环形进度与失败重试"
       }
     ]
   }
