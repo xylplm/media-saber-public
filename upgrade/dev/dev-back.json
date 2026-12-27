@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612272330",
+    "items": [
+      {
+        "commit": "918d325ba41cdcc13b4787919135b08526862990",
+        "author": "liurongjie",
+        "date": "2026-12-27 23:29:36",
+        "message": "feat: 云目录同步上报默认关闭, 通知补齐与重推防重入"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272239",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 23:25:50",
         "message": "fix: 分享访问统计拆为文件读取与访问会话双口径"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262240",
-    "items": [
-      {
-        "commit": "1e2b6a8ef7e1321702e59985908e852fa1f0e0e2",
-        "author": "liurongjie",
-        "date": "2026-12-26 22:39:22",
-        "message": "Revert \"fix: 分享访问次数补充落地页与导入验证会话计数（/info 通过校验即计数，按分享+IP 10 分钟去重）\""
       }
     ]
   }
