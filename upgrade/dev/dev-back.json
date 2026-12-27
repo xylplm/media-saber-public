@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612272340",
+    "items": [
+      {
+        "commit": "03aa4721d8996326d3e30db20f7783809b37087d",
+        "author": "liurongjie",
+        "date": "2026-12-27 23:43:00",
+        "message": "fix: MS 分享编辑表单隐藏代理签名/索引/签名无效配置项"
+      },
+      {
+        "commit": "b869a68432a24fe73fd10ab8db21249f4fbdcc47",
+        "author": "liurongjie",
+        "date": "2026-12-27 23:39:55",
+        "message": "fix: 分享挂载自愈后回写存储状态为正常, 修复管理页错误徽章残留"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272330",
     "items": [
       {
@@ -101,17 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 01:00:28",
         "message": "feat: 分享二阶段增强与 MS 分享自动转存, 链接统一 /mss/, allow_strm 开关与 STRM 拦截, 禁二次分享, 总/每日访问上限与配额重置"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262326",
-    "items": [
-      {
-        "commit": "12dc9733935e0b8552e316a901786a9ea0a65a63",
-        "author": "liurongjie",
-        "date": "2026-12-26 23:25:50",
-        "message": "fix: 分享访问统计拆为文件读取与访问会话双口径"
       }
     ]
   }
