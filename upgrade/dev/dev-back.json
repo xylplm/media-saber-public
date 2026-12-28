@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281902",
+    "items": [
+      {
+        "commit": "a673926805de24ae436ddb994efc37f518fd9eb9",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:01:42",
+        "message": "失效STRM预览单目录读取失败改为跳过不中断"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281851",
     "items": [
       {
@@ -125,23 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 13:13:15",
         "message": "feat: ms分享STRM播放懒转存, 播放前同步复制副本到自己云存储"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272340",
-    "items": [
-      {
-        "commit": "03aa4721d8996326d3e30db20f7783809b37087d",
-        "author": "liurongjie",
-        "date": "2026-12-27 23:43:00",
-        "message": "fix: MS 分享编辑表单隐藏代理签名/索引/签名无效配置项"
-      },
-      {
-        "commit": "b869a68432a24fe73fd10ab8db21249f4fbdcc47",
-        "author": "liurongjie",
-        "date": "2026-12-27 23:39:55",
-        "message": "fix: 分享挂载自愈后回写存储状态为正常, 修复管理页错误徽章残留"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281902",
+    "items": [
+      {
+        "commit": "aac99b1ae8887f5fb3360699d6595d211914dcd0",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:01:42",
+        "message": "同步失效STRM预览限流跳过策略说明"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281851",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 13:13:23",
         "message": "docs: 更新目录分享第16节懒转存设计, 基础设置加ms分享STRM播放转存目录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271821",
-    "items": [
-      {
-        "commit": "74f8824e51d22e7334a23ab1dd49f915bacb0fd1",
-        "author": "liurongjie",
-        "date": "2026-12-27 18:20:10",
-        "message": "fix ✨: 存储管理筛选区样式优化，卡片区分转存临时挂载"
       }
     ]
   }
