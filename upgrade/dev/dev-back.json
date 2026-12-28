@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612281722",
+    "items": [
+      {
+        "commit": "c363b7d29718414d6202c8aca5a0ae1b684f23e2",
+        "author": "liurongjie",
+        "date": "2026-12-28 17:22:09",
+        "message": "fix: 跟随同步缓存清理后移, 源树过滤口径对齐, identity补pickCode比对"
+      },
+      {
+        "commit": "1562920d8c74e4676f3e15d48eaa2608e43a7dc3",
+        "author": "liurongjie",
+        "date": "2026-12-28 17:13:12",
+        "message": "fix: 兼容 E001 三位集数解析，上报补齐季集避免远端误判"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281657",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 21:20:41",
         "message": "fix: 分享驱动同步与自愈增加失败原因日志"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272056",
-    "items": [
-      {
-        "commit": "2b0e15a61b17ff27dc79d0ad47db1cb89b6b04d8",
-        "author": "liurongjie",
-        "date": "2026-12-27 20:55:38",
-        "message": "fix: 自分享启动 502 后驱动首次访问自愈"
       }
     ]
   }

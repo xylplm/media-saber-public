@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281722",
+    "items": [
+      {
+        "commit": "5763f63a5748246fa01cc1245e5c17aacb43788d",
+        "author": "liurongjie",
+        "date": "2026-12-28 17:22:17",
+        "message": "docs: 补充§17第十轮详细审查记录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281657",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 23:55:12",
         "message": "fix 🐛: 分享自定义有效期改为日期选择器组件"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262326",
-    "items": [
-      {
-        "commit": "03dc2148382d72836e6abeee51f1e762e00cff8a",
-        "author": "liurongjie",
-        "date": "2026-12-26 23:25:55",
-        "message": "feat: 分享管理页双口径统计与口令掩码切换"
       }
     ]
   }
