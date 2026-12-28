@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612281806",
+    "items": [
+      {
+        "commit": "abe7cf4600e69d0fdf56e55ac5c127f8f4608f51",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:05:47",
+        "message": "feat: ms分享导入默认跟随, 隐藏无效代理项, 未关联任务普通提醒"
+      },
+      {
+        "commit": "1abf4a1ff9f8c921d7eb6e257f2e7fe6be047929",
+        "author": "liurongjie",
+        "date": "2026-12-28 17:33:12",
+        "message": "docs: 归位懒转存副本路径函数注释"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281722",
     "items": [
       {
@@ -125,17 +142,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 21:41:00",
         "message": "fix: 拆分 allow_strm 同步与驱动初始化，避免慢源阻塞开关同步"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272121",
-    "items": [
-      {
-        "commit": "a0bfb107291e44b78f040dd54ad996a85927dae0",
-        "author": "liurongjie",
-        "date": "2026-12-27 21:20:41",
-        "message": "fix: 分享驱动同步与自愈增加失败原因日志"
       }
     ]
   }

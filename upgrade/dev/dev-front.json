@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612281806",
+    "items": [
+      {
+        "commit": "b9b218121324f0e8753ab06a99c269c323cdfa34",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:05:58",
+        "message": "feat: 跟随入口收进更多菜单, 弹窗分区卡片式优化, 更新文档"
+      },
+      {
+        "commit": "af83237c5321994d19184ee56129002c141b5fdb",
+        "author": "liurongjie",
+        "date": "2026-12-28 17:33:18",
+        "message": "docs: 补充当日全部改动第十一轮全面复查记录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281722",
     "items": [
       {
@@ -113,23 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 10:03:30",
         "message": "feat ✨: 分享有效期改为可选日期选择器，不选则永久有效"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612270938",
-    "items": [
-      {
-        "commit": "d21a61301051f8f0438fe91d46729227281d75dd",
-        "author": "liurongjie",
-        "date": "2026-12-27 01:00:28",
-        "message": "feat: 分享二阶段增强适配, /mss/ 路由, 用途开关与访问上限表单, 配额展示重置, STRM 拦截提示, 转存临时挂载开关, 修复组件测试基建"
-      },
-      {
-        "commit": "f1f1d1697c1dc5b3993be7f8f0359f3b0f0856d8",
-        "author": "liurongjie",
-        "date": "2026-12-26 23:55:12",
-        "message": "fix 🐛: 分享自定义有效期改为日期选择器组件"
       }
     ]
   }
