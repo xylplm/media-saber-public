@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612281329",
+    "items": [
+      {
+        "commit": "5be9b107b52a3e53200c147aa9e8ceac301623ca",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:28:08",
+        "message": "docs: 修正第16节懒转存副本优先判定与零回源表述"
+      },
+      {
+        "commit": "02cae6388fe0c469370cf4303877450a0f1057b0",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:20:13",
+        "message": "docs: 修正懒转存等待上限与后台自愈表述"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281313",
     "items": [
       {
@@ -107,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 21:50:37",
         "message": "feat ✨: 目录分享页移动端卡片列表与单行操作栏，隐藏重复页头"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612261747",
-    "items": [
-      {
-        "commit": "751ab7390aa5a2c244f5bf768a17271945067240",
-        "author": "liurongjie",
-        "date": "2026-12-26 17:46:09",
-        "message": "feat ✨: 新建分享默认随机口令与7天有效期，修复导入解析按钮与落地页展示"
       }
     ]
   }

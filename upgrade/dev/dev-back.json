@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281329",
+    "items": [
+      {
+        "commit": "f9e9a8611d20605283c406919cd8ad40f09cc219",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:26:57",
+        "message": "fix: ms分享STRM懒转存副本优先判定, 已转存副本播放零回源分享者"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281313",
     "items": [
       {
@@ -101,23 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 18:20:03",
         "message": "fix: 分享导入重复检测忽略转存临时挂载，禁止手动使用临时目录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271020",
-    "items": [
-      {
-        "commit": "6bae03424edfbea994f161cdfa7daccf59f56580",
-        "author": "liurongjie",
-        "date": "2026-12-27 10:19:56",
-        "message": "fix: MS 分享消息链接单次探测, 重置链接与跨日配额响应修正, 严格小写匹配与 STRM 全文件校验"
-      },
-      {
-        "commit": "1d8d21df1fc54a313d8e9b4b59f90c85b750db97",
-        "author": "liurongjie",
-        "date": "2026-12-27 10:03:33",
-        "message": "fix: 修复 MS 分享消息链接误用 115 归一化导致自动转存失效"
       }
     ]
   }
