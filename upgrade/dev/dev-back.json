@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281920",
+    "items": [
+      {
+        "commit": "dbe10e68db03593c1440f9ae4c02cbfc567b2f5c",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:20:19",
+        "message": "全局失效STRM预览按时限停止遍历剩余规则并缩短预算"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281902",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 13:26:57",
         "message": "fix: ms分享STRM懒转存副本优先判定, 已转存副本播放零回源分享者"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281313",
-    "items": [
-      {
-        "commit": "bc99a1e5c655d3eda68a0f1a656ca68f08f2182e",
-        "author": "liurongjie",
-        "date": "2026-12-28 13:13:15",
-        "message": "feat: ms分享STRM播放懒转存, 播放前同步复制副本到自己云存储"
       }
     ]
   }
