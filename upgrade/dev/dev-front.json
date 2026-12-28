@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281827",
+    "items": [
+      {
+        "commit": "50056a9a8afeb01e88568db47abebbba33151872",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:25:58",
+        "message": "失效STRM清理迁至Strm生成页并支持全规则，更新计划与审查文档"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281806",
     "items": [
       {
@@ -113,23 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 15:43:13",
         "message": "fix ✨: 分享只读挂载标签统一显示只读"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271020",
-    "items": [
-      {
-        "commit": "51eb1384d32cb1228484f949fd8c55a817af8b89",
-        "author": "liurongjie",
-        "date": "2026-12-27 10:19:59",
-        "message": "docs: 补充云存储目录分享第五轮复审与修复记录"
-      },
-      {
-        "commit": "4398abbf2e89a6c143961906f92a3c4658c90a86",
-        "author": "liurongjie",
-        "date": "2026-12-27 10:03:30",
-        "message": "feat ✨: 分享有效期改为可选日期选择器，不选则永久有效"
       }
     ]
   }

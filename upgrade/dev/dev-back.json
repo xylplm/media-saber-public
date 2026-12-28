@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281827",
+    "items": [
+      {
+        "commit": "da58b315a6405c624da361fa4567ca438c098dee",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:25:55",
+        "message": "全局失效STRM清理接口与服务，移除ms分享专用清理接口"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281806",
     "items": [
       {
@@ -131,17 +142,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 22:39:01",
         "message": "fix: allow_strm 同步失败退避，自愈校验并发去重"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272141",
-    "items": [
-      {
-        "commit": "38e4bad3c0a15158906fb83a196c36542d7dfedf",
-        "author": "liurongjie",
-        "date": "2026-12-27 21:41:00",
-        "message": "fix: 拆分 allow_strm 同步与驱动初始化，避免慢源阻塞开关同步"
       }
     ]
   }
