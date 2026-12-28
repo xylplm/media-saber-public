@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281313",
+    "items": [
+      {
+        "commit": "02a150a678c6867e20805efe430d367678009f5f",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:13:23",
+        "message": "docs: 更新目录分享第16节懒转存设计, 基础设置加ms分享STRM播放转存目录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612271821",
     "items": [
       {
@@ -107,17 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 17:46:09",
         "message": "feat ✨: 新建分享默认随机口令与7天有效期，修复导入解析按钮与落地页展示"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612261625",
-    "items": [
-      {
-        "commit": "cf39735f84013f701832362909b0bb9e35f397a6",
-        "author": "liurongjie",
-        "date": "2026-12-26 16:21:54",
-        "message": "feat ✨: 云存储目录分享（管理页、链接与导入弹窗、免登录落地页、hash 透传类型）"
       }
     ]
   }

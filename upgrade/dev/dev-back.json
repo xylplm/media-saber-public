@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281313",
+    "items": [
+      {
+        "commit": "bc99a1e5c655d3eda68a0f1a656ca68f08f2182e",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:13:15",
+        "message": "feat: ms分享STRM播放懒转存, 播放前同步复制副本到自己云存储"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612272340",
     "items": [
       {
@@ -107,17 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 10:03:33",
         "message": "fix: 修复 MS 分享消息链接误用 115 归一化导致自动转存失效"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612270938",
-    "items": [
-      {
-        "commit": "9e71054cb20380b68b856363e8cd1c6a4916c692",
-        "author": "liurongjie",
-        "date": "2026-12-27 01:00:28",
-        "message": "feat: 分享二阶段增强与 MS 分享自动转存, 链接统一 /mss/, allow_strm 开关与 STRM 拦截, 禁二次分享, 总/每日访问上限与配额重置"
       }
     ]
   }
