@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612281657",
+    "items": [
+      {
+        "commit": "096fded82fdecfccd6efbdf5a3c22de98b9a84e3",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:56:55",
+        "message": "fix: 跟随操作失败提示, 同步版本回读, 补充第九轮审查记录"
+      },
+      {
+        "commit": "074bdd66077dcd466c4f62f8bffc467177b4ebf5",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:44:20",
+        "message": "ms分享跟随源变更前端：跟随配置弹窗、一键同步与清理入口、分享版本展示"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281341",
     "items": [
       {
@@ -113,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 23:25:55",
         "message": "feat: 分享管理页双口径统计与口令掩码切换"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262209",
-    "items": [
-      {
-        "commit": "37ad058d60d950bc096fe75772a034cdfa60d07c",
-        "author": "liurongjie",
-        "date": "2026-12-26 22:09:12",
-        "message": "fix 🐛: 分享只读挂载隐藏上传后删除源文件开关，驱动名改为 MediaSaber 分享"
       }
     ]
   }

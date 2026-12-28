@@ -1,5 +1,34 @@
 [
   {
+    "version": "DEV_202612281657",
+    "items": [
+      {
+        "commit": "db3370390e1d8b090c653a5b3c87302339c729e8",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:56:47",
+        "message": "fix: ms分享版本探测仅404降级, 副本清理路径同源校验, 失效预览口径对齐"
+      },
+      {
+        "commit": "abab9214c08835e1a2a3d54a2b7d08d5b2e26f05",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:49:49",
+        "message": "fix: 补提交ms分享跟随一键操作handler"
+      },
+      {
+        "commit": "8990cad0d9c3ac5322d8a79f976270ddedc19373",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:44:10",
+        "message": "ms分享新增源目录变更跟随与STRM增量同步：免登录版本接口、三层内容信号采样、增量对齐与一键清理"
+      },
+      {
+        "commit": "3f84a45ffa9699afadd52e1547ee572ce458416b",
+        "author": "liurongjie",
+        "date": "2026-12-28 16:36:10",
+        "message": "fix: 豆瓣接口切换 rexxar 免签名，修复 apikey 封禁 400"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281341",
     "items": [
       {
@@ -101,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 20:55:38",
         "message": "fix: 自分享启动 502 后驱动首次访问自愈"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272042",
-    "items": [
-      {
-        "commit": "2babf8f22de72b13b9dd01f5a527b05959a2bb92",
-        "author": "liurongjie",
-        "date": "2026-12-27 20:40:39",
-        "message": "fix: 分享挂载 allow_strm 短 TTL 同步，分享方改开关后无需重载挂载"
       }
     ]
   }
