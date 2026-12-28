@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281958",
+    "items": [
+      {
+        "commit": "9d9a5099a5d155bcdf4a578991d3671a99289020",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:57:39",
+        "message": "全局失效STRM预览本地遍历与远程检查统一受总时限约束"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281946",
     "items": [
       {
@@ -107,35 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 17:13:12",
         "message": "fix: 兼容 E001 三位集数解析，上报补齐季集避免远端误判"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281657",
-    "items": [
-      {
-        "commit": "db3370390e1d8b090c653a5b3c87302339c729e8",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:56:47",
-        "message": "fix: ms分享版本探测仅404降级, 副本清理路径同源校验, 失效预览口径对齐"
-      },
-      {
-        "commit": "abab9214c08835e1a2a3d54a2b7d08d5b2e26f05",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:49:49",
-        "message": "fix: 补提交ms分享跟随一键操作handler"
-      },
-      {
-        "commit": "8990cad0d9c3ac5322d8a79f976270ddedc19373",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:44:10",
-        "message": "ms分享新增源目录变更跟随与STRM增量同步：免登录版本接口、三层内容信号采样、增量对齐与一键清理"
-      },
-      {
-        "commit": "3f84a45ffa9699afadd52e1547ee572ce458416b",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:36:10",
-        "message": "fix: 豆瓣接口切换 rexxar 免签名，修复 apikey 封禁 400"
       }
     ]
   }

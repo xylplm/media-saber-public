@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281958",
+    "items": [
+      {
+        "commit": "73bf5afd4aaf8dca644ad3cbaba3b9e108a64aab",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:57:39",
+        "message": "同步失效STRM预览总时限口径"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281946",
     "items": [
       {
@@ -101,23 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 17:22:17",
         "message": "docs: 补充§17第十轮详细审查记录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281657",
-    "items": [
-      {
-        "commit": "096fded82fdecfccd6efbdf5a3c22de98b9a84e3",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:56:55",
-        "message": "fix: 跟随操作失败提示, 同步版本回读, 补充第九轮审查记录"
-      },
-      {
-        "commit": "074bdd66077dcd466c4f62f8bffc467177b4ebf5",
-        "author": "liurongjie",
-        "date": "2026-12-28 16:44:20",
-        "message": "ms分享跟随源变更前端：跟随配置弹窗、一键同步与清理入口、分享版本展示"
       }
     ]
   }
