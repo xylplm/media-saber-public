@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281341",
+    "items": [
+      {
+        "commit": "144dc9a06a955b90906b4bdb9dd689ead3331747",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:41:30",
+        "message": "docs: 记录实测发现的懒转存副本自动整理冲突与修复"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281329",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-26 22:09:12",
         "message": "fix 🐛: 分享只读挂载隐藏上传后删除源文件开关，驱动名改为 MediaSaber 分享"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612262151",
-    "items": [
-      {
-        "commit": "bbabbc40e993d9a0632dd2f7258cb5e718f81518",
-        "author": "liurongjie",
-        "date": "2026-12-26 21:50:37",
-        "message": "feat ✨: 目录分享页移动端卡片列表与单行操作栏，隐藏重复页头"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281341",
+    "items": [
+      {
+        "commit": "d1046e10a943ab9e6ac95bb278ceea0e0c73e780",
+        "author": "liurongjie",
+        "date": "2026-12-28 13:41:08",
+        "message": "fix: 懒转存副本跳过上传后自动整理, 避免重复复制"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281329",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 20:40:39",
         "message": "fix: 分享挂载 allow_strm 短 TTL 同步，分享方改开关后无需重载挂载"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271821",
-    "items": [
-      {
-        "commit": "b001bd3aedefe9c560fde5e63f22b88aca0bb4ae",
-        "author": "liurongjie",
-        "date": "2026-12-27 18:20:03",
-        "message": "fix: 分享导入重复检测忽略转存临时挂载，禁止手动使用临时目录"
       }
     ]
   }
