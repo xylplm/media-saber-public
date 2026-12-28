@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281839",
+    "items": [
+      {
+        "commit": "1c11b7f9ec0de1afcb7467b6760a300540fe25aa",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:39:03",
+        "message": "失效STRM预览改为按候选父目录枚举，避免全源树递归超时"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281827",
     "items": [
       {
@@ -131,17 +142,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 23:29:36",
         "message": "feat: 云目录同步上报默认关闭, 通知补齐与重推防重入"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272239",
-    "items": [
-      {
-        "commit": "ec007bf2ff1d26e21f4f41653c51077003cb612e",
-        "author": "liurongjie",
-        "date": "2026-12-27 22:39:01",
-        "message": "fix: allow_strm 同步失败退避，自愈校验并发去重"
       }
     ]
   }

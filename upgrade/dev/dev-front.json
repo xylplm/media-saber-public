@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281839",
+    "items": [
+      {
+        "commit": "788b075c2ebf6d8c3e47a545faca21e42917d5fe",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:39:04",
+        "message": "补充失效STRM预览性能优化与线上试跑记录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281827",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 16:02:52",
         "message": "fix ✨: 分享有效期日期框后缀横排并同行显示 STRM 开关"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271543",
-    "items": [
-      {
-        "commit": "bba03597f534a17467067d38b17ee6ca64ebf4c4",
-        "author": "liurongjie",
-        "date": "2026-12-27 15:43:13",
-        "message": "fix ✨: 分享只读挂载标签统一显示只读"
       }
     ]
   }
