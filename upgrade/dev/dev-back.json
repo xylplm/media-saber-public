@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281934",
+    "items": [
+      {
+        "commit": "b0adb35a62e462f4300a1c03496f6684b219c194",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:34:23",
+        "message": "全局失效STRM预览只读目录缓存，单规则支持定向回源"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281920",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 13:41:08",
         "message": "fix: 懒转存副本跳过上传后自动整理, 避免重复复制"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281329",
-    "items": [
-      {
-        "commit": "f9e9a8611d20605283c406919cd8ad40f09cc219",
-        "author": "liurongjie",
-        "date": "2026-12-28 13:26:57",
-        "message": "fix: ms分享STRM懒转存副本优先判定, 已转存副本播放零回源分享者"
       }
     ]
   }

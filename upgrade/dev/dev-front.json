@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281934",
+    "items": [
+      {
+        "commit": "e48599c331f90ca4047b0a006620c7ddffff9ddb",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:34:23",
+        "message": "全局失效STRM清理提示缓存口径，同步文档"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281920",
     "items": [
       {
@@ -107,23 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 13:41:30",
         "message": "docs: 记录实测发现的懒转存副本自动整理冲突与修复"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281329",
-    "items": [
-      {
-        "commit": "5be9b107b52a3e53200c147aa9e8ceac301623ca",
-        "author": "liurongjie",
-        "date": "2026-12-28 13:28:08",
-        "message": "docs: 修正第16节懒转存副本优先判定与零回源表述"
-      },
-      {
-        "commit": "02cae6388fe0c469370cf4303877450a0f1057b0",
-        "author": "liurongjie",
-        "date": "2026-12-28 13:20:13",
-        "message": "docs: 修正懒转存等待上限与后台自愈表述"
       }
     ]
   }
