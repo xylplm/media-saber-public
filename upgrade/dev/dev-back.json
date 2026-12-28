@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281851",
+    "items": [
+      {
+        "commit": "04c92ec1210f5e7d4e50f40f08faae44fd95e179",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:51:05",
+        "message": "失效STRM预览优先读目录缓存并设总时限，避免网关504"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281839",
     "items": [
       {
@@ -131,17 +142,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 23:39:55",
         "message": "fix: 分享挂载自愈后回写存储状态为正常, 修复管理页错误徽章残留"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612272330",
-    "items": [
-      {
-        "commit": "918d325ba41cdcc13b4787919135b08526862990",
-        "author": "liurongjie",
-        "date": "2026-12-27 23:29:36",
-        "message": "feat: 云目录同步上报默认关闭, 通知补齐与重推防重入"
       }
     ]
   }

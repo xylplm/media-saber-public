@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281851",
+    "items": [
+      {
+        "commit": "939a2d251ccec1d1ccd6a14950e08ca930de1803",
+        "author": "liurongjie",
+        "date": "2026-12-28 18:51:05",
+        "message": "更新失效STRM预览缓存优先与超时策略说明"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281839",
     "items": [
       {
@@ -113,17 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-27 18:20:10",
         "message": "fix ✨: 存储管理筛选区样式优化，卡片区分转存临时挂载"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612271603",
-    "items": [
-      {
-        "commit": "39d48f036edfdf601284daddccfa4873f0ebb1db",
-        "author": "liurongjie",
-        "date": "2026-12-27 16:02:52",
-        "message": "fix ✨: 分享有效期日期框后缀横排并同行显示 STRM 开关"
       }
     ]
   }
