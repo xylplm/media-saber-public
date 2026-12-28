@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612281946",
+    "items": [
+      {
+        "commit": "6a4cf8d0f3978c05289c03e89cc82e32ee05959e",
+        "author": "liurongjie",
+        "date": "2026-12-28 19:45:48",
+        "message": "补充失效STRM本地扫描优化记录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281934",
     "items": [
       {
@@ -107,17 +118,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 16:44:20",
         "message": "ms分享跟随源变更前端：跟随配置弹窗、一键同步与清理入口、分享版本展示"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281341",
-    "items": [
-      {
-        "commit": "144dc9a06a955b90906b4bdb9dd689ead3331747",
-        "author": "liurongjie",
-        "date": "2026-12-28 13:41:30",
-        "message": "docs: 记录实测发现的懒转存副本自动整理冲突与修复"
       }
     ]
   }
