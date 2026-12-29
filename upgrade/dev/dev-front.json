@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291449",
+    "items": [
+      {
+        "commit": "4148d2ddc9f5287cdb961ceca2f8c6cc813a87fd",
+        "author": "liurongjie",
+        "date": "2026-12-29 14:44:38",
+        "message": "目录分享复制链接改为直接复制链接和口令"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291350",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:01:42",
         "message": "同步失效STRM预览限流跳过策略说明"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281851",
-    "items": [
-      {
-        "commit": "939a2d251ccec1d1ccd6a14950e08ca930de1803",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:51:05",
-        "message": "更新失效STRM预览缓存优先与超时策略说明"
       }
     ]
   }
