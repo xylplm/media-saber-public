@@ -1,5 +1,70 @@
 [
   {
+    "version": "DEV_202612291103",
+    "items": [
+      {
+        "commit": "01d3b2e63acdcf331d7d7c2b0b0b5ba4f5e7fd2a",
+        "author": "liurongjie",
+        "date": "2026-12-29 11:02:38",
+        "message": "一键同步与分享导入路由超时统一为5分钟"
+      },
+      {
+        "commit": "4b280ed023d9a28b5ab3b4daafbfcacd82e0665d",
+        "author": "liurongjie",
+        "date": "2026-12-29 10:52:18",
+        "message": "前后端目录超时统一为5分钟"
+      },
+      {
+        "commit": "5525ae775a51b4d47c07744ddff64a1ac8693e1b",
+        "author": "liurongjie",
+        "date": "2026-12-29 10:42:19",
+        "message": "跟随源变更默认开启, 版本探测改5分钟, 目录接口超时放宽"
+      },
+      {
+        "commit": "7151e35d912cae6289dcee8a0e65d66241df687a",
+        "author": "liurongjie",
+        "date": "2026-12-29 10:06:16",
+        "message": "大目录分享列目录超时优化, 公开列表分页与115页大小自适应"
+      },
+      {
+        "commit": "784ec41ab2c116e02dde7feb2dfcdc103ad641c6",
+        "author": "xylplm",
+        "date": "2026-12-29 09:56:38",
+        "message": "fix 🐛: 图片代理 webp 透传纳入缓存与上游类型嗅探兜底, 补 processImage 单测"
+      },
+      {
+        "commit": "ea9af5b27883f58737f87c006d8a84ea42379d80",
+        "author": "xylplm",
+        "date": "2026-12-29 09:52:50",
+        "message": "perf ⚡: 图片代理增加回源失败负缓存与内存热层"
+      },
+      {
+        "commit": "80f161655b749f7fdd9f5d1d26edb508b1ad8087",
+        "author": "xylplm",
+        "date": "2026-12-29 09:49:27",
+        "message": "perf ⚡: 图片代理启用 H2 连接复用与并发回源合并, 小原图透传免重编码"
+      },
+      {
+        "commit": "9105ae136449cd0361fae7317404711e28f75894",
+        "author": "xylplm",
+        "date": "2026-12-29 09:35:27",
+        "message": "fix 🐛: 企微推图解码启用 EXIF 自动摆正, 手机照片不再横躺"
+      },
+      {
+        "commit": "fcd96baa5c87d1b5da25eaa0c54e0dfc2c3ea2f4",
+        "author": "xylplm",
+        "date": "2026-12-29 09:33:03",
+        "message": "deps 📦: imaging 换用社区续命 fork 修复恶意图片崩溃漏洞"
+      },
+      {
+        "commit": "0da65159918f6b7538f867e2fe2462146fe3ffa0",
+        "author": "xylplm",
+        "date": "2026-12-29 09:18:11",
+        "message": "deps 📦: excelize 升级 v2.11.1 修复无界列属性拖垮进程漏洞"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612290857",
     "items": [
       {
@@ -95,23 +160,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:25:55",
         "message": "全局失效STRM清理接口与服务，移除ms分享专用清理接口"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281806",
-    "items": [
-      {
-        "commit": "abe7cf4600e69d0fdf56e55ac5c127f8f4608f51",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:05:47",
-        "message": "feat: ms分享导入默认跟随, 隐藏无效代理项, 未关联任务普通提醒"
-      },
-      {
-        "commit": "1abf4a1ff9f8c921d7eb6e257f2e7fe6be047929",
-        "author": "liurongjie",
-        "date": "2026-12-28 17:33:12",
-        "message": "docs: 归位懒转存副本路径函数注释"
       }
     ]
   }
