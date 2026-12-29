@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291350",
+    "items": [
+      {
+        "commit": "1db500611e4dc3b030b1f327f653c897b77b49c1",
+        "author": "liurongjie",
+        "date": "2026-12-29 13:43:08",
+        "message": "修复分享跟随版本去重与快照漏发，更新配置异常提示"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291201",
     "items": [
       {
@@ -155,17 +166,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:01:42",
         "message": "失效STRM预览单目录读取失败改为跳过不中断"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281851",
-    "items": [
-      {
-        "commit": "04c92ec1210f5e7d4e50f40f08faae44fd95e179",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:51:05",
-        "message": "失效STRM预览优先读目录缓存并设总时限，避免网关504"
       }
     ]
   }

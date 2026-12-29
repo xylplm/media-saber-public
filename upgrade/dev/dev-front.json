@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291350",
+    "items": [
+      {
+        "commit": "5ffd0f9e93de2b10ee89fb4ca56e5f232bf99cff",
+        "author": "liurongjie",
+        "date": "2026-12-29 13:43:20",
+        "message": "更新分享复查记录与长耗时超时注释"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291201",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:51:05",
         "message": "更新失效STRM预览缓存优先与超时策略说明"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281839",
-    "items": [
-      {
-        "commit": "788b075c2ebf6d8c3e47a545faca21e42917d5fe",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:39:04",
-        "message": "补充失效STRM预览性能优化与线上试跑记录"
       }
     ]
   }
