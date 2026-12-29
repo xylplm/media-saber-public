@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291130",
+    "items": [
+      {
+        "commit": "e3d45dc9dff4877bb9b585d9923336a25db8ddad",
+        "author": "liurongjie",
+        "date": "2026-12-29 11:30:02",
+        "message": "移除一键立即同步，跟随变更自动同步STRM"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291103",
     "items": [
       {
@@ -149,17 +160,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:39:03",
         "message": "失效STRM预览改为按候选父目录枚举，避免全源树递归超时"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281827",
-    "items": [
-      {
-        "commit": "da58b315a6405c624da361fa4567ca438c098dee",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:25:55",
-        "message": "全局失效STRM清理接口与服务，移除ms分享专用清理接口"
       }
     ]
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291130",
+    "items": [
+      {
+        "commit": "c706566e7917573cb105d01ed1419bc79deca792",
+        "author": "liurongjie",
+        "date": "2026-12-29 11:30:03",
+        "message": "移除一键立即同步按钮，改为自动增量同步"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291103",
     "items": [
       {
@@ -119,23 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:25:58",
         "message": "失效STRM清理迁至Strm生成页并支持全规则，更新计划与审查文档"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281806",
-    "items": [
-      {
-        "commit": "b9b218121324f0e8753ab06a99c269c323cdfa34",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:05:58",
-        "message": "feat: 跟随入口收进更多菜单, 弹窗分区卡片式优化, 更新文档"
-      },
-      {
-        "commit": "af83237c5321994d19184ee56129002c141b5fdb",
-        "author": "liurongjie",
-        "date": "2026-12-28 17:33:18",
-        "message": "docs: 补充当日全部改动第十一轮全面复查记录"
       }
     ]
   }
