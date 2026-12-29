@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612291201",
+    "items": [
+      {
+        "commit": "42713cf804806004a5242dd1eac5763d8c274937",
+        "author": "liurongjie",
+        "date": "2026-12-29 12:01:10",
+        "message": "移除分享跟随清理副本接口,默认缓存改40分钟"
+      },
+      {
+        "commit": "f9e1ff4ab7af4e2581f5d658b034139c59e74ab6",
+        "author": "liurongjie",
+        "date": "2026-12-29 11:44:31",
+        "message": "115快链提取码失效时按路径刷新提取码重试并自愈STRM"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291130",
     "items": [
       {
@@ -149,17 +166,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:51:05",
         "message": "失效STRM预览优先读目录缓存并设总时限，避免网关504"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281839",
-    "items": [
-      {
-        "commit": "1c11b7f9ec0de1afcb7467b6760a300540fe25aa",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:39:03",
-        "message": "失效STRM预览改为按候选父目录枚举，避免全源树递归超时"
       }
     ]
   }

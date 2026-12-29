@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291201",
+    "items": [
+      {
+        "commit": "506f120ed06eaaf8aff0a0d88f3b191f50183626",
+        "author": "liurongjie",
+        "date": "2026-12-29 12:01:10",
+        "message": "移除跟随源变更弹窗与更多操作入口"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291130",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 18:39:04",
         "message": "补充失效STRM预览性能优化与线上试跑记录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281827",
-    "items": [
-      {
-        "commit": "50056a9a8afeb01e88568db47abebbba33151872",
-        "author": "liurongjie",
-        "date": "2026-12-28 18:25:58",
-        "message": "失效STRM清理迁至Strm生成页并支持全规则，更新计划与审查文档"
       }
     ]
   }
