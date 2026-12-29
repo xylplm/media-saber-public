@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291556",
+    "items": [
+      {
+        "commit": "e86cb6c711eab035fbf369732188137199bb87b3",
+        "author": "俊臣",
+        "date": "2026-12-29 14:34:36",
+        "message": "fix: make STRM User-Agent optional and proxy missing-UA playback"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291350",
     "items": [
       {
@@ -155,17 +166,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:20:19",
         "message": "全局失效STRM预览按时限停止遍历剩余规则并缩短预算"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281902",
-    "items": [
-      {
-        "commit": "a673926805de24ae436ddb994efc37f518fd9eb9",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:01:42",
-        "message": "失效STRM预览单目录读取失败改为跳过不中断"
       }
     ]
   }
