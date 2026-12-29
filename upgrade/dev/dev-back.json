@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612291845",
+    "items": [
+      {
+        "commit": "c70ec14bfd1846919c98090db37bce87bcd1e40f",
+        "author": "liurongjie",
+        "date": "2026-12-29 18:16:09",
+        "message": "修复分享提取码自愈与分页截断，隔离探测阻塞，消除并发竞态，补齐重试与通知"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291556",
     "items": [
       {
@@ -155,17 +166,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:34:23",
         "message": "全局失效STRM预览只读目录缓存，单规则支持定向回源"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281920",
-    "items": [
-      {
-        "commit": "dbe10e68db03593c1440f9ae4c02cbfc567b2f5c",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:20:19",
-        "message": "全局失效STRM预览按时限停止遍历剩余规则并缩短预算"
       }
     ]
   }
