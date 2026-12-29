@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612290857",
+    "items": [
+      {
+        "commit": "49bd5db59a935162d0a06de0eb9ef56c049cc546",
+        "author": "xylplm",
+        "date": "2026-12-29 08:56:13",
+        "message": "feat ✨: 媒体服务入库通知在时间上方增加集数行，剧集级事件多集合并区间显示"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612281958",
     "items": [
       {
@@ -101,23 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 17:33:12",
         "message": "docs: 归位懒转存副本路径函数注释"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281722",
-    "items": [
-      {
-        "commit": "c363b7d29718414d6202c8aca5a0ae1b684f23e2",
-        "author": "liurongjie",
-        "date": "2026-12-28 17:22:09",
-        "message": "fix: 跟随同步缓存清理后移, 源树过滤口径对齐, identity补pickCode比对"
-      },
-      {
-        "commit": "1562920d8c74e4676f3e15d48eaa2608e43a7dc3",
-        "author": "liurongjie",
-        "date": "2026-12-28 17:13:12",
-        "message": "fix: 兼容 E001 三位集数解析，上报补齐季集避免远端误判"
       }
     ]
   }
