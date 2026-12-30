@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612301054",
+    "items": [
+      {
+        "commit": "3d152ea04cbfa820c0511aaf2a429d5475945441",
+        "author": "liurongjie",
+        "date": "2026-12-30 10:54:23",
+        "message": "优化ms分享启动初始化与自愈，消除502/EOF首载失败"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612301004",
     "items": [
       {
@@ -167,17 +178,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:57:39",
         "message": "全局失效STRM预览本地遍历与远程检查统一受总时限约束"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281946",
-    "items": [
-      {
-        "commit": "d6beab8964afde7e94c98a705c85b6f927b39125",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:45:48",
-        "message": "失效STRM本地扫描改用ReadDir避免逐文件stat"
       }
     ]
   }
