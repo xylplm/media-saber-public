@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612301314",
+    "items": [
+      {
+        "commit": "4d9989fb2cd618d31d61527372edfa9b234bc4a5",
+        "author": "liurongjie",
+        "date": "2026-12-30 13:13:33",
+        "message": "延后ms分享挂载至HTTP就绪后加载，补齐默认设置删除缓存失效"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612301054",
     "items": [
       {
@@ -167,17 +178,6 @@
         "author": "xylplm",
         "date": "2026-12-29 08:56:13",
         "message": "feat ✨: 媒体服务入库通知在时间上方增加集数行，剧集级事件多集合并区间显示"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281958",
-    "items": [
-      {
-        "commit": "9d9a5099a5d155bcdf4a578991d3671a99289020",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:57:39",
-        "message": "全局失效STRM预览本地遍历与远程检查统一受总时限约束"
       }
     ]
   }

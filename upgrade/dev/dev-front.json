@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612301314",
+    "items": [
+      {
+        "commit": "0dd4c9485c5b47d9e22c15cc7919452977047150",
+        "author": "liurongjie",
+        "date": "2026-12-30 13:13:38",
+        "message": "修复新增订阅跟随默认缓存陈旧与就绪判定不一致"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612301020",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:34:23",
         "message": "全局失效STRM清理提示缓存口径，同步文档"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281920",
-    "items": [
-      {
-        "commit": "c8b19647b18a1d36f93b050c95b7b1226ad99667",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:20:19",
-        "message": "同步全局失效STRM预览时限与分片返回说明"
       }
     ]
   }
