@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612301020",
+    "items": [
+      {
+        "commit": "93239ca880f686b7e19d0ce6384533b14f232266",
+        "author": "liurongjie",
+        "date": "2026-12-30 10:20:24",
+        "message": "Strm规则卡片标题按最短可区分路径显示上级目录"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291449",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:20:19",
         "message": "同步全局失效STRM预览时限与分片返回说明"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281902",
-    "items": [
-      {
-        "commit": "aac99b1ae8887f5fb3360699d6595d211914dcd0",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:01:42",
-        "message": "同步失效STRM预览限流跳过策略说明"
       }
     ]
   }
