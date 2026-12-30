@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612302225",
+    "items": [
+      {
+        "commit": "ad77eb48cc9e79d7bafcd85b640acab1aeb03f43",
+        "author": "xylplm",
+        "date": "2026-12-30 22:21:02",
+        "message": "feat ✨: Emby探索订阅，webhook接收library.subscribe事件自动创建订阅"
+      },
+      {
+        "commit": "7e92da90e27eba7ba1772f2fc73494f2b670219c",
+        "author": "xylplm",
+        "date": "2026-12-30 22:21:02",
+        "message": "chore 🔧: 插件元数据岁印刷新，对齐git历史更新时间与版本号"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612302107",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 11:44:31",
         "message": "115快链提取码失效时按路径刷新提取码重试并自愈STRM"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291130",
-    "items": [
-      {
-        "commit": "e3d45dc9dff4877bb9b585d9923336a25db8ddad",
-        "author": "liurongjie",
-        "date": "2026-12-29 11:30:02",
-        "message": "移除一键立即同步，跟随变更自动同步STRM"
       }
     ]
   }

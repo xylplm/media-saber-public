@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612302225",
+    "items": [
+      {
+        "commit": "757fc083948f0da9525ea57cd4271c2d11619b53",
+        "author": "GateCross",
+        "date": "2026-12-30 22:30:13",
+        "message": "fix: 修复系统升级下载速度单位重复显示"
+      },
+      {
+        "commit": "6d0773e86c93f603b8caf8283b742b0b1a388ba3",
+        "author": "xylplm",
+        "date": "2026-12-30 22:21:11",
+        "message": "feat ✨: Webhook地址弹窗新增Emby探索订阅说明与教程入口"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612301314",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:45:48",
         "message": "补充失效STRM本地扫描优化记录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281934",
-    "items": [
-      {
-        "commit": "e48599c331f90ca4047b0a006620c7ddffff9ddb",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:34:23",
-        "message": "全局失效STRM清理提示缓存口径，同步文档"
       }
     ]
   }
