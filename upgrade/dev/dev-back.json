@@ -1,5 +1,28 @@
 [
   {
+    "version": "DEV_202612301004",
+    "items": [
+      {
+        "commit": "a14d4ab701e0adf9d8f405c96bc47a464b5ec8d8",
+        "author": "liurongjie",
+        "date": "2026-12-30 10:09:25",
+        "message": "修复虚拟父目录刷新与STRM生成失败，补齐子分享挂载拦截"
+      },
+      {
+        "commit": "53a97b5e56bd2e4598897e47b68ca1d33e05398a",
+        "author": "liurongjie",
+        "date": "2026-12-30 10:03:18",
+        "message": "ms分享创建默认允许生成STRM，未传allowStrm时默认开启"
+      },
+      {
+        "commit": "5c50e60de296c4412d5aff030264e225105dc967",
+        "author": "俊臣",
+        "date": "2026-12-29 22:46:14",
+        "message": "fix 🐛: 补齐极影视播放请求参数 (#39)"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612291845",
     "items": [
       {
@@ -155,17 +178,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:45:48",
         "message": "失效STRM本地扫描改用ReadDir避免逐文件stat"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281934",
-    "items": [
-      {
-        "commit": "b0adb35a62e462f4300a1c03496f6684b219c194",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:34:23",
-        "message": "全局失效STRM预览只读目录缓存，单规则支持定向回源"
       }
     ]
   }
