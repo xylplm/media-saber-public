@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612301354",
+    "items": [
+      {
+        "commit": "16b5f08728b25d89d53c6b1480356923ee44c05e",
+        "author": "liurongjie",
+        "date": "2026-12-30 13:53:59",
+        "message": "修复并发刷新目录清单串用与搜索取消收尾误报"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612301314",
     "items": [
       {
@@ -167,17 +178,6 @@
         "author": "xylplm",
         "date": "2026-12-29 09:18:11",
         "message": "deps 📦: excelize 升级 v2.11.1 修复无界列属性拖垮进程漏洞"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612290857",
-    "items": [
-      {
-        "commit": "49bd5db59a935162d0a06de0eb9ef56c049cc546",
-        "author": "xylplm",
-        "date": "2026-12-29 08:56:13",
-        "message": "feat ✨: 媒体服务入库通知在时间上方增加集数行，剧集级事件多集合并区间显示"
       }
     ]
   }
