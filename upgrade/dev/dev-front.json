@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612312126",
+    "items": [
+      {
+        "commit": "d0cbde517b85e3614d748433851dfe6cad0166d4",
+        "author": "xylplm",
+        "date": "2026-12-31 20:01:05",
+        "message": "feat ✨: 举报弹窗支持信息错误修正表单，运维审核新增差异对照确认修正弹窗"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311539",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 14:44:38",
         "message": "目录分享复制链接改为直接复制链接和口令"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291350",
-    "items": [
-      {
-        "commit": "5ffd0f9e93de2b10ee89fb4ca56e5f232bf99cff",
-        "author": "liurongjie",
-        "date": "2026-12-29 13:43:20",
-        "message": "更新分享复查记录与长耗时超时注释"
       }
     ]
   }

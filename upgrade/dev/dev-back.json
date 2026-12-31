@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612312126",
+    "items": [
+      {
+        "commit": "53522192b9b4110a2d68a9822b285c1a6c03f5e4",
+        "author": "liurongjie",
+        "date": "2026-12-31 21:24:35",
+        "message": "任务取消即停并抑制取消错误日志"
+      },
+      {
+        "commit": "a08f382ac22a73631e562f1d31df55f7bee60b61",
+        "author": "xylplm",
+        "date": "2026-12-31 20:01:00",
+        "message": "feat ✨: 举报接口透传信息错误修正快照与审核备注，举报列表支持类型筛选"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311603",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-30 13:53:59",
         "message": "修复并发刷新目录清单串用与搜索取消收尾误报"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612301314",
-    "items": [
-      {
-        "commit": "4d9989fb2cd618d31d61527372edfa9b234bc4a5",
-        "author": "liurongjie",
-        "date": "2026-12-30 13:13:33",
-        "message": "延后ms分享挂载至HTTP就绪后加载，补齐默认设置删除缓存失效"
       }
     ]
   }
