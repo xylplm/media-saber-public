@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311142",
+    "items": [
+      {
+        "commit": "fffef6d0c4486a96ea6c777e3282588870dd3e5e",
+        "author": "liurongjie",
+        "date": "2026-12-31 11:42:32",
+        "message": "系统设置补充GitHub Token创建入口与免权限说明"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311112",
     "items": [
       {
@@ -101,41 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 11:30:03",
         "message": "移除一键立即同步按钮，改为自动增量同步"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291103",
-    "items": [
-      {
-        "commit": "c2332343567f6197826d170114bdab92af91084d",
-        "author": "liurongjie",
-        "date": "2026-12-29 11:02:44",
-        "message": "一键同步与分享导入请求超时统一为5分钟"
-      },
-      {
-        "commit": "a938e1411825accea1717ca235cd85bfc5e1c4d8",
-        "author": "liurongjie",
-        "date": "2026-12-29 10:52:22",
-        "message": "目录列举超时统一为5分钟"
-      },
-      {
-        "commit": "592b17e8aba99398629fc03c353515ca532e7541",
-        "author": "liurongjie",
-        "date": "2026-12-29 10:42:19",
-        "message": "跟随弹窗移除开关并改5分钟文案, 目录列举超时放宽至7分钟"
-      },
-      {
-        "commit": "12846908d20f49d60394e34cc4b564c3a007ed62",
-        "author": "liurongjie",
-        "date": "2026-12-29 10:06:16",
-        "message": "云存储文件列表区分加载失败态, 超时提示与重试按钮"
-      },
-      {
-        "commit": "6ce5c6cd51b4bdb403aef17173c46fc76608a08f",
-        "author": "xylplm",
-        "date": "2026-12-29 09:22:02",
-        "message": "deps 📦: 升级 domutils/es-toolkit/semver 修复传递依赖漏洞"
       }
     ]
   }
