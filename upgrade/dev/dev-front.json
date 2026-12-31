@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311012",
+    "items": [
+      {
+        "commit": "3a2d56e2b61445965c9ec5cb6e1e1312704cd229",
+        "author": "GateCross",
+        "date": "2026-12-31 10:04:42",
+        "message": "fix: 仅在升级进度视图展示成功时自动刷新页面"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612302225",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-28 19:57:39",
         "message": "同步失效STRM预览总时限口径"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281946",
-    "items": [
-      {
-        "commit": "6a4cf8d0f3978c05289c03e89cc82e32ee05959e",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:45:48",
-        "message": "补充失效STRM本地扫描优化记录"
       }
     ]
   }
