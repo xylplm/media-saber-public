@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311112",
+    "items": [
+      {
+        "commit": "099826f6ef23fc16800e16aa4691d80fa7dd0be4",
+        "author": "liurongjie",
+        "date": "2026-12-31 11:10:58",
+        "message": "失败任务卡片展示持久化失败原因"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311012",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "xylplm",
         "date": "2026-12-29 09:22:02",
         "message": "deps 📦: 升级 domutils/es-toolkit/semver 修复传递依赖漏洞"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612281958",
-    "items": [
-      {
-        "commit": "73bf5afd4aaf8dca644ad3cbaba3b9e108a64aab",
-        "author": "liurongjie",
-        "date": "2026-12-28 19:57:39",
-        "message": "同步失效STRM预览总时限口径"
       }
     ]
   }

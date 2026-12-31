@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612311112",
+    "items": [
+      {
+        "commit": "3827911e780949a48f92aea80afb3c9177b41ae5",
+        "author": "liurongjie",
+        "date": "2026-12-31 11:10:54",
+        "message": "修复探测超时限速与失败污染，支持多版本同步与导出分批流式处理"
+      },
+      {
+        "commit": "6f88522e6b136295979948606b775bcc56483715",
+        "author": "liurongjie",
+        "date": "2026-12-31 11:10:54",
+        "message": "持久化任务失败原因并在任务信息中返回"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612310944",
     "items": [
       {
@@ -119,17 +136,6 @@
         "author": "俊臣",
         "date": "2026-12-29 14:34:36",
         "message": "fix: make STRM User-Agent optional and proxy missing-UA playback"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291350",
-    "items": [
-      {
-        "commit": "1db500611e4dc3b030b1f327f653c897b77b49c1",
-        "author": "liurongjie",
-        "date": "2026-12-29 13:43:08",
-        "message": "修复分享跟随版本去重与快照漏发，更新配置异常提示"
       }
     ]
   }
