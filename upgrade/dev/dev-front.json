@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311539",
+    "items": [
+      {
+        "commit": "c3a2f615db8faa4c53b5f8441c95b321a25cd2b5",
+        "author": "liurongjie",
+        "date": "2026-12-31 15:39:30",
+        "message": "GitHub Token 引导只保留 Classic Token 入口"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311444",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 13:43:20",
         "message": "更新分享复查记录与长耗时超时注释"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291201",
-    "items": [
-      {
-        "commit": "506f120ed06eaaf8aff0a0d88f3b191f50183626",
-        "author": "liurongjie",
-        "date": "2026-12-29 12:01:10",
-        "message": "移除跟随源变更弹窗与更多操作入口"
       }
     ]
   }
