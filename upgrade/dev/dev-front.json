@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612312206",
+    "items": [
+      {
+        "commit": "4ca5fcb0cefec7a9971887e785f06bcb3791c875",
+        "author": "xylplm",
+        "date": "2026-12-31 22:04:24",
+        "message": "fix 🐛: 举报修正表单补 formGroup 包裹修复报错与不填充, 标签字段与错误提示对齐主流样式"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612312126",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-30 10:20:24",
         "message": "Strm规则卡片标题按最短可区分路径显示上级目录"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291449",
-    "items": [
-      {
-        "commit": "4148d2ddc9f5287cdb961ceca2f8c6cc813a87fd",
-        "author": "liurongjie",
-        "date": "2026-12-29 14:44:38",
-        "message": "目录分享复制链接改为直接复制链接和口令"
       }
     ]
   }
