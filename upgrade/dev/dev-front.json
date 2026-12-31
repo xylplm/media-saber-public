@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311444",
+    "items": [
+      {
+        "commit": "fe3b1b1d70fa15e7a0ebb81a5b02378ae8c5fb0c",
+        "author": "liurongjie",
+        "date": "2026-12-31 14:41:46",
+        "message": "路径选择器默认定位已选目录, 移除 ms 分享 STRM 限制开关与提示"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311142",
     "items": [
       {
@@ -101,17 +112,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 12:01:10",
         "message": "移除跟随源变更弹窗与更多操作入口"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291130",
-    "items": [
-      {
-        "commit": "c706566e7917573cb105d01ed1419bc79deca792",
-        "author": "liurongjie",
-        "date": "2026-12-29 11:30:03",
-        "message": "移除一键立即同步按钮，改为自动增量同步"
       }
     ]
   }

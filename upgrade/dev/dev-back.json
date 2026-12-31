@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202612311444",
+    "items": [
+      {
+        "commit": "d120efade868faf2c5aa8d59239e44345a0a6c35",
+        "author": "liurongjie",
+        "date": "2026-12-31 14:44:33",
+        "message": "补提交 CD2 挂载范围判断文件, 修复打包缺失"
+      },
+      {
+        "commit": "fbd736376e8a1a492ca62a7f78da838464a31aa7",
+        "author": "liurongjie",
+        "date": "2026-12-31 14:41:41",
+        "message": "放开 ms 分享 STRM 限制并恒为 true, 按 CD2 托管范围过滤后置刷新, STRM 子目录 5 分钟目录缓存"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311231",
     "items": [
       {
@@ -125,17 +142,6 @@
         "author": "俊臣",
         "date": "2026-12-29 22:46:14",
         "message": "fix 🐛: 补齐极影视播放请求参数 (#39)"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291845",
-    "items": [
-      {
-        "commit": "c70ec14bfd1846919c98090db37bce87bcd1e40f",
-        "author": "liurongjie",
-        "date": "2026-12-29 18:16:09",
-        "message": "修复分享提取码自愈与分页截断，隔离探测阻塞，消除并发竞态，补齐重试与通知"
       }
     ]
   }
