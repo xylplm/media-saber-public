@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311603",
+    "items": [
+      {
+        "commit": "2ca44dfb3ce6a8ae8267fa835506e192cd586856",
+        "author": "liurongjie",
+        "date": "2026-12-31 16:03:15",
+        "message": "修复批量 STRM 多目录刷新漏判 Paths 未入队"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311527",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-30 13:13:33",
         "message": "延后ms分享挂载至HTTP就绪后加载，补齐默认设置删除缓存失效"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612301054",
-    "items": [
-      {
-        "commit": "3d152ea04cbfa820c0511aaf2a429d5475945441",
-        "author": "liurongjie",
-        "date": "2026-12-30 10:54:23",
-        "message": "优化ms分享启动初始化与自愈，消除502/EOF首载失败"
       }
     ]
   }
