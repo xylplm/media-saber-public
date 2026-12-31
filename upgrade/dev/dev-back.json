@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612311231",
+    "items": [
+      {
+        "commit": "4a043d9ff953116b7b45e38c5b0e58d6b7935de2",
+        "author": "liurongjie",
+        "date": "2026-12-31 12:31:31",
+        "message": "批量生成 STRM 按父目录合并 CD2 与媒体库后置刷新"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612311112",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 18:16:09",
         "message": "修复分享提取码自愈与分页截断，隔离探测阻塞，消除并发竞态，补齐重试与通知"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291556",
-    "items": [
-      {
-        "commit": "e86cb6c711eab035fbf369732188137199bb87b3",
-        "author": "俊臣",
-        "date": "2026-12-29 14:34:36",
-        "message": "fix: make STRM User-Agent optional and proxy missing-UA playback"
       }
     ]
   }
