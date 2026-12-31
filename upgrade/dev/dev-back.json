@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202612310944",
+    "items": [
+      {
+        "commit": "02084b23192cf02dd706091dd9950a000fb35956",
+        "author": "GateCross",
+        "date": "2026-12-31 09:43:38",
+        "message": "fix: 修复上传删源多表漏删、空目录并发误删、刷流元数据兜底及未完成停种保护"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612302225",
     "items": [
       {
@@ -119,23 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-29 13:43:08",
         "message": "修复分享跟随版本去重与快照漏发，更新配置异常提示"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612291201",
-    "items": [
-      {
-        "commit": "42713cf804806004a5242dd1eac5763d8c274937",
-        "author": "liurongjie",
-        "date": "2026-12-29 12:01:10",
-        "message": "移除分享跟随清理副本接口,默认缓存改40分钟"
-      },
-      {
-        "commit": "f9e1ff4ab7af4e2581f5d658b034139c59e74ab6",
-        "author": "liurongjie",
-        "date": "2026-12-29 11:44:31",
-        "message": "115快链提取码失效时按路径刷新提取码重试并自愈STRM"
       }
     ]
   }
