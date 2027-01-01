@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202701011253",
+    "items": [
+      {
+        "commit": "768e11bfbe93613a491fae0a28c283288b428327",
+        "author": "jiezaizone",
+        "date": "2027-01-01 12:52:26",
+        "message": "精简日志索引与高频调试日志写入"
+      },
+      {
+        "commit": "c5a232366728a3a84d1aa325198efa4bfe1de6e6",
+        "author": "liurongjie",
+        "date": "2027-01-01 00:08:38",
+        "message": "修复 IsPathManaged 路径归一化前导斜杠不一致与带点目录截断误判"
+      }
+    ]
+  },
+  {
     "version": "DEV_202612312126",
     "items": [
       {
@@ -125,17 +142,6 @@
         "author": "GateCross",
         "date": "2026-12-30 21:04:54",
         "message": "fix: 云端资源上报元数据改为按文件逐条落库与精确匹配"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612301354",
-    "items": [
-      {
-        "commit": "16b5f08728b25d89d53c6b1480356923ee44c05e",
-        "author": "liurongjie",
-        "date": "2026-12-30 13:53:59",
-        "message": "修复并发刷新目录清单串用与搜索取消收尾误报"
       }
     ]
   }
