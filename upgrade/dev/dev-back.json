@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202701020122",
+    "items": [
+      {
+        "commit": "3db048f10047ff9ec16b07d84373dc0bcb1e0ffe",
+        "author": "liurongjie",
+        "date": "2027-01-02 01:21:57",
+        "message": "MediaProxy 播放链路补齐 ms 分享 STRM 懒转存"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701011253",
     "items": [
       {
@@ -125,23 +136,6 @@
         "author": "xylplm",
         "date": "2026-12-30 22:21:02",
         "message": "chore 🔧: 插件元数据岁印刷新，对齐git历史更新时间与版本号"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612302107",
-    "items": [
-      {
-        "commit": "ee5c1c7c009e90e499950669527c5ad3d88c4db2",
-        "author": "GateCross",
-        "date": "2026-12-30 21:07:07",
-        "message": "fix: 修复同目录多包种子漏删及空目录清理边界与未完成保护"
-      },
-      {
-        "commit": "171157420ce13a7db7d192403aa660a85ffff7b6",
-        "author": "GateCross",
-        "date": "2026-12-30 21:04:54",
-        "message": "fix: 云端资源上报元数据改为按文件逐条落库与精确匹配"
       }
     ]
   }
