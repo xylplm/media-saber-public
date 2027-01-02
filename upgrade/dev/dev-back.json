@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202701021414",
+    "items": [
+      {
+        "commit": "6d893371e06830008fa333b53b1c02a12cad5cb7",
+        "author": "liurongjie",
+        "date": "2027-01-02 14:13:57",
+        "message": "历史记录与媒体库搜索改用 trigram 索引，补齐 transfer_fail 路径索引，刷新大表统计信息"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701021129",
     "items": [
       {
@@ -125,17 +136,6 @@
         "author": "liurongjie",
         "date": "2026-12-31 11:10:54",
         "message": "持久化任务失败原因并在任务信息中返回"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612310944",
-    "items": [
-      {
-        "commit": "02084b23192cf02dd706091dd9950a000fb35956",
-        "author": "GateCross",
-        "date": "2026-12-31 09:43:38",
-        "message": "fix: 修复上传删源多表漏删、空目录并发误删、刷流元数据兜底及未完成停种保护"
       }
     ]
   }
