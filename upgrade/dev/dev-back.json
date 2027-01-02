@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202701022001",
+    "items": [
+      {
+        "commit": "25c3626f48ce16bc79777a8cfb249511edc70638",
+        "author": "liurongjie",
+        "date": "2027-01-02 20:00:01",
+        "message": "日志关键词查询拆段适配部分索引，trgm 索引 DDL 入库，webhook 定点同步去重改占位，清理 115 上传死字段"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701021756",
     "items": [
       {
@@ -119,17 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-31 14:41:41",
         "message": "放开 ms 分享 STRM 限制并恒为 true, 按 CD2 托管范围过滤后置刷新, STRM 子目录 5 分钟目录缓存"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612311231",
-    "items": [
-      {
-        "commit": "4a043d9ff953116b7b45e38c5b0e58d6b7935de2",
-        "author": "liurongjie",
-        "date": "2026-12-31 12:31:31",
-        "message": "批量生成 STRM 按父目录合并 CD2 与媒体库后置刷新"
       }
     ]
   }
