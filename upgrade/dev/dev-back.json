@@ -1,5 +1,22 @@
 [
   {
+    "version": "DEV_202701021129",
+    "items": [
+      {
+        "commit": "c1e30495859f99c1fdcff2ec31da3492aeffbe83",
+        "author": "liurongjie",
+        "date": "2027-01-02 11:29:18",
+        "message": "隔离 webhook 并发池并补齐 Emby HTTP STRM 懒转存"
+      },
+      {
+        "commit": "8f0e21258685ed66763fcb7c34e225052a27f249",
+        "author": "GateCross",
+        "date": "2027-01-02 11:28:38",
+        "message": "fix: 恢复 Emby 非浏览器客户端播放 strm 优先走直链"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701020122",
     "items": [
       {
@@ -119,23 +136,6 @@
         "author": "GateCross",
         "date": "2026-12-31 09:43:38",
         "message": "fix: 修复上传删源多表漏删、空目录并发误删、刷流元数据兜底及未完成停种保护"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612302225",
-    "items": [
-      {
-        "commit": "ad77eb48cc9e79d7bafcd85b640acab1aeb03f43",
-        "author": "xylplm",
-        "date": "2026-12-30 22:21:02",
-        "message": "feat ✨: Emby探索订阅，webhook接收library.subscribe事件自动创建订阅"
-      },
-      {
-        "commit": "7e92da90e27eba7ba1772f2fc73494f2b670219c",
-        "author": "xylplm",
-        "date": "2026-12-30 22:21:02",
-        "message": "chore 🔧: 插件元数据岁印刷新，对齐git历史更新时间与版本号"
       }
     ]
   }
