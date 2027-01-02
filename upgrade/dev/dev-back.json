@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202701021756",
+    "items": [
+      {
+        "commit": "cd14c293548dc695aba12e25dc63d6311d85e7dd",
+        "author": "liurongjie",
+        "date": "2027-01-02 17:56:39",
+        "message": "修复 115 上传校验空读与企业微信回调重试重复回复"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701021414",
     "items": [
       {
@@ -119,23 +130,6 @@
         "author": "liurongjie",
         "date": "2026-12-31 12:31:31",
         "message": "批量生成 STRM 按父目录合并 CD2 与媒体库后置刷新"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612311112",
-    "items": [
-      {
-        "commit": "3827911e780949a48f92aea80afb3c9177b41ae5",
-        "author": "liurongjie",
-        "date": "2026-12-31 11:10:54",
-        "message": "修复探测超时限速与失败污染，支持多版本同步与导出分批流式处理"
-      },
-      {
-        "commit": "6f88522e6b136295979948606b775bcc56483715",
-        "author": "liurongjie",
-        "date": "2026-12-31 11:10:54",
-        "message": "持久化任务失败原因并在任务信息中返回"
       }
     ]
   }
