@@ -1,5 +1,16 @@
 [
   {
+    "version": "DEV_202701022112",
+    "items": [
+      {
+        "commit": "0e9d40c6e1eb48b0bac6f1f2da6d68990cd22a19",
+        "author": "liurongjie",
+        "date": "2027-01-02 21:10:45",
+        "message": "媒体库标题搜索加 trgm 索引与物化 CTE，历史记录搜索计数封顶，消息表补 type 索引，删冗余 path_source 索引"
+      }
+    ]
+  },
+  {
     "version": "DEV_202701022001",
     "items": [
       {
@@ -113,23 +124,6 @@
         "author": "liurongjie",
         "date": "2026-12-31 15:26:59",
         "message": "STRM 生成任务级复用 API Key 与后置刷新窗口, 精简目录缓存日志"
-      }
-    ]
-  },
-  {
-    "version": "DEV_202612311444",
-    "items": [
-      {
-        "commit": "d120efade868faf2c5aa8d59239e44345a0a6c35",
-        "author": "liurongjie",
-        "date": "2026-12-31 14:44:33",
-        "message": "补提交 CD2 挂载范围判断文件, 修复打包缺失"
-      },
-      {
-        "commit": "fbd736376e8a1a492ca62a7f78da838464a31aa7",
-        "author": "liurongjie",
-        "date": "2026-12-31 14:41:41",
-        "message": "放开 ms 分享 STRM 限制并恒为 true, 按 CD2 托管范围过滤后置刷新, STRM 子目录 5 分钟目录缓存"
       }
     ]
   }
